@@ -2,6 +2,9 @@
   "title": "Animated Characters Retro",
   "meta": {
     "Tags": [],
+    "Features": [
+      "🎞️Animation"
+    ],
     "Files": 8,
     "License": "Creative Commons CC0"
   },
@@ -19,6 +22,7 @@
   },
   "_raw_meta": {
     "Tags": "<a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag\">character</a><a href=\"https://kenney.nl/assets/tag:zombie\" class=\"asset-tag\">zombie</a><a href=\"https://kenney.nl/assets/tag:survivor\" class=\"asset-tag\">survivor</a><a href=\"https://kenney.nl/assets/tag:survival\" class=\"asset-tag\">survival</a>",
+    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎞️</span>Animation</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
     "Files": "8×",
     "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
   },
@@ -26,5 +30,5 @@
   "images": [
     "https://kenney.nl/media/pages/assets/animated-characters-retro/a25bc0a3d2-1670690130/preview.png"
   ],
-  "download_url": "#"
+  "download_url": null
 }
