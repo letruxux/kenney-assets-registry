@@ -1,35 +1,36 @@
 {
   "title": "City Kit (Industrial)",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎨Variation(s)"
-    ],
-    "Files": 40,
-    "License": "Creative Commons CC0"
+    "Released": "June 25, 2025",
+    "Last update 2.0": "August 31, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2025",
-      "date": "2025-06-25T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Solar/wind energy, plus more",
-      "date": "2026-08-31T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2025-06-25T00:00:00.000Z",
-    "updatedAt": "2026-08-31T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag\">city</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a><a href=\"https://kenney.nl/assets/tag:factory\" class=\"asset-tag\">factory</a><a href=\"https://kenney.nl/assets/tag:warehouse\" class=\"asset-tag\">warehouse</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "40×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "June 25, 2025",
+    "Last update 2.0": "August 31, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a><a href=\"https://kenney.nl/assets/tag:factory\" class=\"asset-tag no-select\">factory</a><a href=\"https://kenney.nl/assets/tag:warehouse\" class=\"asset-tag no-select\">warehouse</a>"
   },
   "slug": "city-kit-industrial",
   "images": [

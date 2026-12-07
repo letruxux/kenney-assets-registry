@@ -1,26 +1,29 @@
 {
   "title": "Modular Characters",
   "meta": {
-    "Tags": [],
-    "Files": 425,
-    "License": "Creative Commons CC0"
+    "Released": "October 13, 2014",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-10-13T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-10-13T00:00:00.000Z",
-    "updatedAt": "2014-10-13T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag\">character</a><a href=\"https://kenney.nl/assets/tag:modular\" class=\"asset-tag\">modular</a>",
-    "Files": "425×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 13, 2014",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a><a href=\"https://kenney.nl/assets/tag:modular\" class=\"asset-tag no-select\">modular</a>"
   },
   "slug": "modular-characters",
   "images": [

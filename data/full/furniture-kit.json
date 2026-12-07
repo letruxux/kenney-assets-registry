@@ -1,0 +1,34 @@
+{
+  "title": "Furniture Kit",
+  "meta": {
+    "Released": "October 20, 2018",
+    "Tags": []
+  },
+  "updates": [
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    }
+  ],
+  "_extracted": {
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
+  },
+  "_raw_meta": {
+    "Released": "October 20, 2018",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:furniture\" class=\"asset-tag no-select\">furniture</a><a href=\"https://kenney.nl/assets/tag:interior\" class=\"asset-tag no-select\">interior</a><a href=\"https://kenney.nl/assets/tag:table\" class=\"asset-tag no-select\">table</a><a href=\"https://kenney.nl/assets/tag:chair\" class=\"asset-tag no-select\">chair</a><a href=\"https://kenney.nl/assets/tag:bed\" class=\"asset-tag no-select\">bed</a>"
+  },
+  "slug": "furniture-kit",
+  "images": [
+    "https://kenney.nl/media/pages/assets/furniture-kit/d049bcc581-1677580840/preview.png",
+    "https://kenney.nl/media/pages/assets/furniture-kit/4573c6a40b-1677580842/sample.png"
+  ],
+  "download_url": null
+}

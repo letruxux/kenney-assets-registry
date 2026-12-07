@@ -1,28 +1,29 @@
 {
   "title": "Pixel Shmup",
   "meta": {
-    "Tags": [],
-    "Tile size": "16 × 16",
-    "Files": 128,
-    "License": "Creative Commons CC0"
+    "Released": "November 1, 2021",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2021",
-      "date": "2021-11-01T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2021-11-01T00:00:00.000Z",
-    "updatedAt": "2021-11-01T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a><a href=\"https://kenney.nl/assets/tag:shmup\" class=\"asset-tag\">shmup</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag\">top-down</a><a href=\"https://kenney.nl/assets/tag:plane\" class=\"asset-tag\">plane</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:16\">16 × 16</a>",
-    "Files": "128×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 1, 2021",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:shmup\" class=\"asset-tag no-select\">shmup</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag no-select\">top-down</a><a href=\"https://kenney.nl/assets/tag:plane\" class=\"asset-tag no-select\">plane</a>"
   },
   "slug": "pixel-shmup",
   "images": [

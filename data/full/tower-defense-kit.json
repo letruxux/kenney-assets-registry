@@ -1,40 +1,36 @@
 {
   "title": "Tower Defense Kit",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎨Variation(s)"
-    ],
-    "Files": 160,
-    "License": "Creative Commons CC0"
+    "Released": "August 28, 2019",
+    "Last update 2.1": "September 16, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2019",
-      "date": "2019-08-28T00:00:00.000Z"
-    },
-    {
-      "name": "2.0",
-      "description": "Completely remade",
-      "date": "2024-09-11T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.1",
-      "description": "Fixed water issue",
-      "date": "2024-09-16T00:00:00.000Z"
+      "description": "2.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2019-08-28T00:00:00.000Z",
-    "updatedAt": "2024-09-16T00:00:00.000Z",
-    "version": "2.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag\">medieval</a><a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag\">castle</a><a href=\"https://kenney.nl/assets/tag:defense\" class=\"asset-tag\">defense</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "160×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "August 28, 2019",
+    "Last update 2.1": "September 16, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag no-select\">medieval</a><a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag no-select\">castle</a><a href=\"https://kenney.nl/assets/tag:defense\" class=\"asset-tag no-select\">defense</a>"
   },
   "slug": "tower-defense-kit",
   "images": [

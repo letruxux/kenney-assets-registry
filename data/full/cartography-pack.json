@@ -1,26 +1,29 @@
 {
   "title": "Cartography Pack",
   "meta": {
-    "Tags": [],
-    "Files": 85,
-    "License": "Creative Commons CC0"
+    "Released": "June 16, 2020",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2020",
-      "date": "2020-06-16T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2020-06-16T00:00:00.000Z",
-    "updatedAt": "2020-06-16T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:map\" class=\"asset-tag\">map</a><a href=\"https://kenney.nl/assets/tag:icon\" class=\"asset-tag\">icon</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag\">town</a><a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag\">castle</a><a href=\"https://kenney.nl/assets/tag:fantasy\" class=\"asset-tag\">fantasy</a>",
-    "Files": "85×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "June 16, 2020",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:map\" class=\"asset-tag no-select\">map</a><a href=\"https://kenney.nl/assets/tag:icon\" class=\"asset-tag no-select\">icon</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a><a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag no-select\">castle</a><a href=\"https://kenney.nl/assets/tag:fantasy\" class=\"asset-tag no-select\">fantasy</a>"
   },
   "slug": "cartography-pack",
   "images": [

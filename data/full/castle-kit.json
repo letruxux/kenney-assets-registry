@@ -1,35 +1,36 @@
 {
   "title": "Castle Kit",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎨Variation(s)"
-    ],
-    "Files": 75,
-    "License": "Creative Commons CC0"
+    "Released": "August 1, 2017",
+    "Last update 2.0": "March 27, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2017",
-      "date": "2017-08-01T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Complete remake",
-      "date": "2024-03-27T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2017-08-01T00:00:00.000Z",
-    "updatedAt": "2024-03-27T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag\">castle</a><a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag\">medieval</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "75×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "August 1, 2017",
+    "Last update 2.0": "March 27, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag no-select\">castle</a><a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag no-select\">medieval</a>"
   },
   "slug": "castle-kit",
   "images": [

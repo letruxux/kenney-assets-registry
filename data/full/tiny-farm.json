@@ -1,28 +1,29 @@
 {
   "title": "Tiny Farm",
   "meta": {
-    "Tags": [],
-    "Tile size": "16 × 16",
-    "Files": 130,
-    "License": "Creative Commons CC0"
+    "Released": "July 1, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2026",
-      "date": "2026-07-01T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2026-07-01T00:00:00.000Z",
-    "updatedAt": "2026-07-01T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:farm\" class=\"asset-tag\">farm</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag\">rpg</a><a href=\"https://kenney.nl/assets/tag:roguelike\" class=\"asset-tag\">roguelike</a><a href=\"https://kenney.nl/assets/tag:map\" class=\"asset-tag\">map</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:16\">16 × 16</a>",
-    "Files": "130×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 1, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:farm\" class=\"asset-tag no-select\">farm</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag no-select\">rpg</a><a href=\"https://kenney.nl/assets/tag:roguelike\" class=\"asset-tag no-select\">roguelike</a><a href=\"https://kenney.nl/assets/tag:map\" class=\"asset-tag no-select\">map</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a>"
   },
   "slug": "tiny-farm",
   "images": [

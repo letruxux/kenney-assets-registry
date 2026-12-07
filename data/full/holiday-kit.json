@@ -1,35 +1,36 @@
 {
   "title": "Holiday Kit",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎞️Animation"
-    ],
-    "Files": 100,
-    "License": "Creative Commons CC0"
+    "Released": "October 3, 2020",
+    "Last update 2.0": "December 11, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2020",
-      "date": "2020-10-03T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Completely remade",
-      "date": "2024-12-11T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2020-10-03T00:00:00.000Z",
-    "updatedAt": "2024-12-11T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:holiday\" class=\"asset-tag\">holiday</a><a href=\"https://kenney.nl/assets/tag:christmas\" class=\"asset-tag\">christmas</a><a href=\"https://kenney.nl/assets/tag:tree\" class=\"asset-tag\">tree</a><a href=\"https://kenney.nl/assets/tag:cabin\" class=\"asset-tag\">cabin</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎞️</span>Animation</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "100×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 3, 2020",
+    "Last update 2.0": "December 11, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:holiday\" class=\"asset-tag no-select\">holiday</a><a href=\"https://kenney.nl/assets/tag:christmas\" class=\"asset-tag no-select\">christmas</a><a href=\"https://kenney.nl/assets/tag:tree\" class=\"asset-tag no-select\">tree</a><a href=\"https://kenney.nl/assets/tag:cabin\" class=\"asset-tag no-select\">cabin</a>"
   },
   "slug": "holiday-kit",
   "images": [

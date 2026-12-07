@@ -1,26 +1,29 @@
 {
   "title": "Pixel Vehicle Pack",
   "meta": {
-    "Tags": [],
-    "Files": 50,
-    "License": "Creative Commons CC0"
+    "Released": "May 19, 2019",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2019",
-      "date": "2019-05-19T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2019-05-19T00:00:00.000Z",
-    "updatedAt": "2019-05-19T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:car\" class=\"asset-tag\">car</a><a href=\"https://kenney.nl/assets/tag:vehicle\" class=\"asset-tag\">vehicle</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a>",
-    "Files": "50×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "May 19, 2019",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:car\" class=\"asset-tag no-select\">car</a><a href=\"https://kenney.nl/assets/tag:vehicle\" class=\"asset-tag no-select\">vehicle</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a>"
   },
   "slug": "pixel-vehicle-pack",
   "images": [

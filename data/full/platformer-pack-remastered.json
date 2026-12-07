@@ -1,26 +1,29 @@
 {
   "title": "Platformer Pack Remastered",
   "meta": {
-    "Tags": [],
-    "Files": 360,
-    "License": "Creative Commons CC0"
+    "Released": "March 23, 2015",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2015",
-      "date": "2015-03-23T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2015-03-23T00:00:00.000Z",
-    "updatedAt": "2015-03-23T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag\">character</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag\">oopi</a>",
-    "Files": "360×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "March 23, 2015",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag no-select\">oopi</a>"
   },
   "slug": "platformer-pack-remastered",
   "images": [

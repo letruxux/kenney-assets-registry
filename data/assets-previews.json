@@ -8,14 +8,6 @@
     "slug": "1-bit-platformer-pack"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/3d-road-tiles/525cc2181c-1677581258/sample-400x.png",
-    "title": "3D Road Tiles",
-    "series": null,
-    "category": "3D",
-    "url": "https://kenney.nl/assets/3d-road-tiles",
-    "slug": "3d-road-tiles"
-  },
-  {
     "cover": "https://kenney.nl/media/pages/assets/abstract-platformer/c345a6a674-1677579168/sample-400x.png",
     "title": "Abstract Platformer",
     "series": null,
@@ -120,12 +112,12 @@
     "slug": "board-game-icons"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/boardgame-pack/993d44b363-1677667639/sample-400x.png",
-    "title": "Board Game Pack",
+    "cover": "https://kenney.nl/media/pages/assets/board-game-info/a096a78505-1674933044/preview-400x.png",
+    "title": "Board Game Info",
     "series": "Board Games",
     "category": "2D",
-    "url": "https://kenney.nl/assets/boardgame-pack",
-    "slug": "boardgame-pack"
+    "url": "https://kenney.nl/assets/board-game-info",
+    "slug": "board-game-info"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/brick-kit/9127eb4267-1716980998/sample-400x.png",
@@ -240,12 +232,12 @@
     "slug": "crosshair-pack"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/cursor-pack/20a4fec3b6-1717599288/preview-400x.png",
-    "title": "Cursor Pack",
+    "cover": "https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview-400x.png",
+    "title": "Cube Pets",
     "series": null,
-    "category": "2D",
-    "url": "https://kenney.nl/assets/cursor-pack",
-    "slug": "cursor-pack"
+    "category": "3D",
+    "url": "https://kenney.nl/assets/cube-pets",
+    "slug": "cube-pets"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/cursor-pixel-pack/c79ea7ecd0-1720601327/preview-400x.png",
@@ -360,12 +352,12 @@
     "slug": "food-kit"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview-400x.png",
-    "title": "Game Icons",
+    "cover": "https://kenney.nl/media/pages/assets/furniture-kit/4573c6a40b-1677580842/sample-400x.png",
+    "title": "Furniture Kit",
     "series": null,
-    "category": "2D",
-    "url": "https://kenney.nl/assets/game-icons",
-    "slug": "game-icons"
+    "category": "3D",
+    "url": "https://kenney.nl/assets/furniture-kit",
+    "slug": "furniture-kit"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/game-icons-expansion/d4501d46fe-1677661639/preview-400x.png",
@@ -480,12 +472,12 @@
     "slug": "input-prompts-pixel-1-bit"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/isometric-blocks/80ab4e78eb-1677662255/sample-400x.png",
-    "title": "Isometric Blocks",
+    "cover": "https://kenney.nl/media/pages/assets/interface-sounds/428fc5f14c-1677589445/preview_interface-400x.png",
+    "title": "Interface Sounds",
     "series": null,
-    "category": "2D",
-    "url": "https://kenney.nl/assets/isometric-blocks",
-    "slug": "isometric-blocks"
+    "category": "Audio",
+    "url": "https://kenney.nl/assets/interface-sounds",
+    "slug": "interface-sounds"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/isometric-miniature-bases/4792621cf8-1686811736/preview-400x.png",
@@ -600,12 +592,12 @@
     "slug": "letter-tiles"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/map-pack/675a439a24-1677662159/sample-400x.png",
-    "title": "Map Pack",
-    "series": null,
+    "cover": "https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview-400x.png",
+    "title": "Light Masks",
+    "series": "VFX",
     "category": "2D",
-    "url": "https://kenney.nl/assets/map-pack",
-    "slug": "map-pack"
+    "url": "https://kenney.nl/assets/light-masks",
+    "slug": "light-masks"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/marble-kit/625f0d5435-1716385096/sample-400x.png",
@@ -720,12 +712,12 @@
     "slug": "mobile-controls"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/modular-cave-kit/ced1b74dc1-1783667089/sample-400x.png",
-    "title": "Modular Cave Kit",
-    "series": "Modular",
+    "cover": "https://kenney.nl/media/pages/assets/modular-buildings/cbda060603-1707397438/sample-400x.png",
+    "title": "Modular Buildings",
+    "series": null,
     "category": "3D",
-    "url": "https://kenney.nl/assets/modular-cave-kit",
-    "slug": "modular-cave-kit"
+    "url": "https://kenney.nl/assets/modular-buildings",
+    "slug": "modular-buildings"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/modular-characters/38079a52c2-1677670334/sample-400x.png",
@@ -840,12 +832,12 @@
     "slug": "pattern-pack-pixel"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/pico-8-city/5b5e43e086-1693576588/sample-400x.png",
-    "title": "Pico-8 City",
-    "series": "Pico-8",
+    "cover": "https://kenney.nl/media/pages/assets/physics-assets/1b9cc12e32-1677667199/sample-400x.png",
+    "title": "Physics Assets",
+    "series": null,
     "category": "2D",
-    "url": "https://kenney.nl/assets/pico-8-city",
-    "slug": "pico-8-city"
+    "url": "https://kenney.nl/assets/physics-assets",
+    "slug": "physics-assets"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/pico-8-platformer/2abfa71aef-1723028951/sample-400x.png",
@@ -960,12 +952,12 @@
     "slug": "platformer-art-buildings"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/platformer-art-deluxe/9566833099-1677696387/sample-400x.png",
-    "title": "Platformer Art Deluxe",
+    "cover": "https://kenney.nl/media/pages/assets/platformer-art-candy/33bea1119a-1677696334/sample-400x.png",
+    "title": "Platformer Art Candy",
     "series": "Platformer Pack",
     "category": "2D",
-    "url": "https://kenney.nl/assets/platformer-art-deluxe",
-    "slug": "platformer-art-deluxe"
+    "url": "https://kenney.nl/assets/platformer-art-candy",
+    "slug": "platformer-art-candy"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/platformer-art-extended-enemies/c0bd6a6bbd-1677696515/sample-400x.png",
@@ -1080,12 +1072,12 @@
     "slug": "prototype-kit"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/puzzle-pack-1/0a346f5b0c-1677669227/sample-400x.jpg",
-    "title": "Puzzle Pack 1",
+    "cover": "https://kenney.nl/media/pages/assets/prototype-textures/f2ebc51899-1677578302/sample-400x.png",
+    "title": "Prototype Textures",
     "series": null,
-    "category": "2D",
-    "url": "https://kenney.nl/assets/puzzle-pack-1",
-    "slug": "puzzle-pack-1"
+    "category": "Textures",
+    "url": "https://kenney.nl/assets/prototype-textures",
+    "slug": "prototype-textures"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/puzzle-pack-2/8b9c51463a-1677667469/sample1-400x.png",
@@ -1136,7 +1128,7 @@
     "slug": "retro-textures-fantasy"
   },
   {
-    "cover": "https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1795353778/sample-400x.png",
+    "cover": "https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1796158179/sample-400x.png",
     "title": "Retro Textures Liminal",
     "series": "Retro",
     "category": "Textures",
@@ -1150,6 +1142,14 @@
     "category": "3D",
     "url": "https://kenney.nl/assets/retro-urban-kit",
     "slug": "retro-urban-kit"
+  },
+  {
+    "cover": "https://kenney.nl/media/pages/assets/road-block-kit/e5c405674e-1796645455/sample-400x.png",
+    "title": "Road Block Kit",
+    "series": null,
+    "category": "3D",
+    "url": "https://kenney.nl/assets/road-block-kit",
+    "slug": "road-block-kit"
   },
   {
     "cover": "https://kenney.nl/media/pages/assets/road-textures/ff59060e3f-1677578345/preview-400x.png",

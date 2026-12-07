@@ -1,26 +1,29 @@
 {
   "title": "Voiceover Pack (Fighter)",
   "meta": {
-    "Tags": [],
-    "Files": 45,
-    "License": "Creative Commons CC0"
+    "Released": "October 28, 2017",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2017",
-      "date": "2017-10-28T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2017-10-28T00:00:00.000Z",
-    "updatedAt": "2017-10-28T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:voice\" class=\"asset-tag\">voice</a><a href=\"https://kenney.nl/assets/tag:male\" class=\"asset-tag\">male</a><a href=\"https://kenney.nl/assets/tag:fighter\" class=\"asset-tag\">fighter</a>",
-    "Files": "45×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 28, 2017",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:voice\" class=\"asset-tag no-select\">voice</a><a href=\"https://kenney.nl/assets/tag:male\" class=\"asset-tag no-select\">male</a><a href=\"https://kenney.nl/assets/tag:fighter\" class=\"asset-tag no-select\">fighter</a>"
   },
   "slug": "voiceover-pack-fighter",
   "images": [

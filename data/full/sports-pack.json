@@ -1,26 +1,29 @@
 {
   "title": "Sports Pack",
   "meta": {
-    "Tags": [],
-    "Files": 380,
-    "License": "Creative Commons CC0"
+    "Released": "April 29, 2017",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2017",
-      "date": "2017-04-29T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2017-04-29T00:00:00.000Z",
-    "updatedAt": "2017-04-29T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:sports\" class=\"asset-tag\">sports</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag\">top-down</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag\">character</a>",
-    "Files": "380×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "April 29, 2017",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:sports\" class=\"asset-tag no-select\">sports</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag no-select\">top-down</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a>"
   },
   "slug": "sports-pack",
   "images": [

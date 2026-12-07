@@ -1,36 +1,36 @@
 {
   "title": "Watercraft Kit",
   "meta": {
-    "Tags": [],
-    "Files": 45,
-    "License": "Creative Commons CC0"
+    "Released": "June 7, 2016",
+    "Last update 2.1": "April 19, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2016",
-      "date": "2016-06-07T00:00:00.000Z"
-    },
-    {
-      "name": "2.0",
-      "description": "Completely remade",
-      "date": "2024-04-17T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.1",
-      "description": "Separated sails and flags",
-      "date": "2024-04-19T00:00:00.000Z"
+      "description": "2.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2016-06-07T00:00:00.000Z",
-    "updatedAt": "2024-04-19T00:00:00.000Z",
-    "version": "2.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:boat\" class=\"asset-tag\">boat</a><a href=\"https://kenney.nl/assets/tag:ship\" class=\"asset-tag\">ship</a><a href=\"https://kenney.nl/assets/tag:watercraft\" class=\"asset-tag\">watercraft</a><a href=\"https://kenney.nl/assets/tag:vehicle\" class=\"asset-tag\">vehicle</a>",
-    "Files": "45×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "June 7, 2016",
+    "Last update 2.1": "April 19, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:boat\" class=\"asset-tag no-select\">boat</a><a href=\"https://kenney.nl/assets/tag:ship\" class=\"asset-tag no-select\">ship</a><a href=\"https://kenney.nl/assets/tag:watercraft\" class=\"asset-tag no-select\">watercraft</a><a href=\"https://kenney.nl/assets/tag:vehicle\" class=\"asset-tag no-select\">vehicle</a>"
   },
   "slug": "watercraft-kit",
   "images": [

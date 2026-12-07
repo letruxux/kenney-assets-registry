@@ -1,26 +1,29 @@
 {
   "title": "Puzzle Pack 2",
   "meta": {
-    "Tags": [],
-    "Files": 795,
-    "License": "Creative Commons CC0"
+    "Released": "April 14, 2015",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2015",
-      "date": "2015-04-14T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2015-04-14T00:00:00.000Z",
-    "updatedAt": "2015-04-14T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:puzzle\" class=\"asset-tag\">puzzle</a><a href=\"https://kenney.nl/assets/tag:paddle\" class=\"asset-tag\">paddle</a><a href=\"https://kenney.nl/assets/tag:brick\" class=\"asset-tag\">brick</a><a href=\"https://kenney.nl/assets/tag:pipe\" class=\"asset-tag\">pipe</a><a href=\"https://kenney.nl/assets/tag:coin\" class=\"asset-tag\">coin</a><a href=\"https://kenney.nl/assets/tag:particle\" class=\"asset-tag\">particle</a>",
-    "Files": "795×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "April 14, 2015",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:puzzle\" class=\"asset-tag no-select\">puzzle</a><a href=\"https://kenney.nl/assets/tag:paddle\" class=\"asset-tag no-select\">paddle</a><a href=\"https://kenney.nl/assets/tag:brick\" class=\"asset-tag no-select\">brick</a><a href=\"https://kenney.nl/assets/tag:pipe\" class=\"asset-tag no-select\">pipe</a><a href=\"https://kenney.nl/assets/tag:coin\" class=\"asset-tag no-select\">coin</a><a href=\"https://kenney.nl/assets/tag:particle\" class=\"asset-tag no-select\">particle</a>"
   },
   "slug": "puzzle-pack-2",
   "images": [

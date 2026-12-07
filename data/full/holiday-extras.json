@@ -1,26 +1,29 @@
 {
   "title": "Holiday Extras",
   "meta": {
-    "Tags": [],
-    "Files": 150,
-    "License": "Creative Commons CC0"
+    "Released": "December 20, 2016",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2016",
-      "date": "2016-12-20T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2016-12-20T00:00:00.000Z",
-    "updatedAt": "2016-12-20T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:roguelike\" class=\"asset-tag\">roguelike</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag\">top-down</a><a href=\"https://kenney.nl/assets/tag:holiday\" class=\"asset-tag\">holiday</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a><a href=\"https://kenney.nl/assets/tag:voxel\" class=\"asset-tag\">voxel</a><a href=\"https://kenney.nl/assets/tag:hexagon\" class=\"asset-tag\">hexagon</a><a href=\"https://kenney.nl/assets/tag:rts\" class=\"asset-tag\">rts</a>",
-    "Files": "150×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "December 20, 2016",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:roguelike\" class=\"asset-tag no-select\">roguelike</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag no-select\">top-down</a><a href=\"https://kenney.nl/assets/tag:holiday\" class=\"asset-tag no-select\">holiday</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:voxel\" class=\"asset-tag no-select\">voxel</a><a href=\"https://kenney.nl/assets/tag:hexagon\" class=\"asset-tag no-select\">hexagon</a><a href=\"https://kenney.nl/assets/tag:rts\" class=\"asset-tag no-select\">rts</a>"
   },
   "slug": "holiday-extras",
   "images": [

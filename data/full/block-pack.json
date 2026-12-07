@@ -1,26 +1,29 @@
 {
   "title": "Block Pack",
   "meta": {
-    "Tags": [],
-    "Files": 100,
-    "License": "Creative Commons CC0"
+    "Released": "July 11, 2022",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-07-11T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-07-11T00:00:00.000Z",
-    "updatedAt": "2022-07-11T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:terrain\" class=\"asset-tag\">terrain</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag\">rpg</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag\">town</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a>",
-    "Files": "100×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 11, 2022",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:terrain\" class=\"asset-tag no-select\">terrain</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag no-select\">rpg</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a>"
   },
   "slug": "block-pack",
   "images": [

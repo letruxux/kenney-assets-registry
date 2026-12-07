@@ -1,31 +1,36 @@
 {
   "title": "Food Kit",
   "meta": {
-    "Tags": [],
-    "Files": 200,
-    "License": "Creative Commons CC0"
+    "Released": "June 2, 2022",
+    "Last update 2.0": "June 26, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-06-02T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Completely remade",
-      "date": "2024-06-26T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-06-02T00:00:00.000Z",
-    "updatedAt": "2024-06-26T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:food\" class=\"asset-tag\">food</a><a href=\"https://kenney.nl/assets/tag:kitchen\" class=\"asset-tag\">kitchen</a><a href=\"https://kenney.nl/assets/tag:eat\" class=\"asset-tag\">eat</a>",
-    "Files": "200×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "June 2, 2022",
+    "Last update 2.0": "June 26, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:food\" class=\"asset-tag no-select\">food</a><a href=\"https://kenney.nl/assets/tag:kitchen\" class=\"asset-tag no-select\">kitchen</a><a href=\"https://kenney.nl/assets/tag:eat\" class=\"asset-tag no-select\">eat</a>"
   },
   "slug": "food-kit",
   "images": [

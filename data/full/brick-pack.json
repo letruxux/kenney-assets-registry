@@ -1,31 +1,36 @@
 {
   "title": "Brick Pack",
   "meta": {
-    "Tags": [],
-    "Files": 106,
-    "License": "Creative Commons CC0"
+    "Released": "May 17, 2015",
+    "Last update 2.0": "July 24, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2015",
-      "date": "2015-05-17T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Completely remade",
-      "date": "2024-07-24T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2015-05-17T00:00:00.000Z",
-    "updatedAt": "2024-07-24T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:brick\" class=\"asset-tag\">brick</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag\">oopi</a>",
-    "Files": "106×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "May 17, 2015",
+    "Last update 2.0": "July 24, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:brick\" class=\"asset-tag no-select\">brick</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag no-select\">oopi</a>"
   },
   "slug": "brick-pack",
   "images": [

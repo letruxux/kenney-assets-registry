@@ -1,33 +1,36 @@
 {
   "title": "Pattern Pack Pixel",
   "meta": {
-    "Tags": [],
-    "Tile size": "16 × 16",
-    "Files": 60,
-    "License": "Creative Commons CC0"
+    "Released": "November 18, 2022",
+    "Last update 1.1": "July 22, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-11-18T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.1",
-      "description": "Small fixes",
-      "date": "2024-07-22T00:00:00.000Z"
+      "description": "1.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-11-18T00:00:00.000Z",
-    "updatedAt": "2024-07-22T00:00:00.000Z",
-    "version": "1.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:pattern\" class=\"asset-tag\">pattern</a><a href=\"https://kenney.nl/assets/tag:texture\" class=\"asset-tag\">texture</a><a href=\"https://kenney.nl/assets/tag:seamless\" class=\"asset-tag\">seamless</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag\">vfx</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:16\">16 × 16</a>",
-    "Files": "60×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 18, 2022",
+    "Last update 1.1": "July 22, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:pattern\" class=\"asset-tag no-select\">pattern</a><a href=\"https://kenney.nl/assets/tag:texture\" class=\"asset-tag no-select\">texture</a><a href=\"https://kenney.nl/assets/tag:seamless\" class=\"asset-tag no-select\">seamless</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag no-select\">vfx</a>"
   },
   "slug": "pattern-pack-pixel",
   "images": [

@@ -1,26 +1,29 @@
 {
   "title": "Pixel Platformer Food Expansion",
   "meta": {
-    "Tags": [],
-    "Files": 110,
-    "License": "Creative Commons CC0"
+    "Released": "October 6, 2023",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2023",
-      "date": "2023-10-06T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2023-10-06T00:00:00.000Z",
-    "updatedAt": "2023-10-06T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:food\" class=\"asset-tag\">food</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a>",
-    "Files": "110×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 6, 2023",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:food\" class=\"asset-tag no-select\">food</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a>"
   },
   "slug": "pixel-platformer-food-expansion",
   "images": [

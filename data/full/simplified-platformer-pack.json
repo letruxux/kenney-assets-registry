@@ -1,26 +1,29 @@
 {
   "title": "Simplified Platformer Pack",
   "meta": {
-    "Tags": [],
-    "Files": 90,
-    "License": "Creative Commons CC0"
+    "Released": "June 26, 2018",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2018",
-      "date": "2018-06-26T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2018-06-26T00:00:00.000Z",
-    "updatedAt": "2018-06-26T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a>",
-    "Files": "90×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "June 26, 2018",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a>"
   },
   "slug": "simplified-platformer-pack",
   "images": [

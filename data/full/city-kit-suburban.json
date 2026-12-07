@@ -1,35 +1,36 @@
 {
   "title": "City Kit (Suburban)",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎨Variation(s)"
-    ],
-    "Files": 40,
-    "License": "Creative Commons CC0"
+    "Released": "December 1, 2020",
+    "Last update 2.0": "April 24, 2025",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2020",
-      "date": "2020-12-01T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Completely remade",
-      "date": "2025-04-24T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2020-12-01T00:00:00.000Z",
-    "updatedAt": "2025-04-24T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag\">city</a><a href=\"https://kenney.nl/assets/tag:suburban\" class=\"asset-tag\">suburban</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "40×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "December 1, 2020",
+    "Last update 2.0": "April 24, 2025",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a><a href=\"https://kenney.nl/assets/tag:suburban\" class=\"asset-tag no-select\">suburban</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a>"
   },
   "slug": "city-kit-suburban",
   "images": [

@@ -1,26 +1,29 @@
 {
   "title": "Digital Audio",
   "meta": {
-    "Tags": [],
-    "Files": 60,
-    "License": "Creative Commons CC0"
+    "Released": "October 9, 2012",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2012",
-      "date": "2012-10-09T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2012-10-09T00:00:00.000Z",
-    "updatedAt": "2012-10-09T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag\">space</a><a href=\"https://kenney.nl/assets/tag:laser\" class=\"asset-tag\">laser</a>",
-    "Files": "60×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 9, 2012",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag no-select\">space</a><a href=\"https://kenney.nl/assets/tag:laser\" class=\"asset-tag no-select\">laser</a>"
   },
   "slug": "digital-audio",
   "images": [

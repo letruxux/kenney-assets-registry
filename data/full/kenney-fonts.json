@@ -1,26 +1,29 @@
 {
   "title": "Kenney Fonts",
   "meta": {
-    "Tags": [],
-    "Files": 11,
-    "License": "Creative Commons CC0"
+    "Released": "May 20, 2014",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-05-20T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-05-20T00:00:00.000Z",
-    "updatedAt": "2014-05-20T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:font\" class=\"asset-tag\">font</a><a href=\"https://kenney.nl/assets/tag:letter\" class=\"asset-tag\">letter</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a>",
-    "Files": "11×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "May 20, 2014",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:font\" class=\"asset-tag no-select\">font</a><a href=\"https://kenney.nl/assets/tag:letter\" class=\"asset-tag no-select\">letter</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a>"
   },
   "slug": "kenney-fonts",
   "images": [

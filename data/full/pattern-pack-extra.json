@@ -1,33 +1,36 @@
 {
   "title": "Pattern Pack Extra",
   "meta": {
-    "Tags": [],
-    "Tile size": "256 × 256",
-    "Files": 80,
-    "License": "Creative Commons CC0"
+    "Released": "August 10, 2026",
+    "Last update 1.1": "August 13, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2026",
-      "date": "2026-08-10T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.1",
-      "description": "Minor fixes",
-      "date": "2026-08-13T00:00:00.000Z"
+      "description": "1.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2026-08-10T00:00:00.000Z",
-    "updatedAt": "2026-08-13T00:00:00.000Z",
-    "version": "1.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:pattern\" class=\"asset-tag\">pattern</a><a href=\"https://kenney.nl/assets/tag:texture\" class=\"asset-tag\">texture</a><a href=\"https://kenney.nl/assets/tag:seamless\" class=\"asset-tag\">seamless</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag\">vfx</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:256\">256 × 256</a>",
-    "Files": "80×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "August 10, 2026",
+    "Last update 1.1": "August 13, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:pattern\" class=\"asset-tag no-select\">pattern</a><a href=\"https://kenney.nl/assets/tag:texture\" class=\"asset-tag no-select\">texture</a><a href=\"https://kenney.nl/assets/tag:seamless\" class=\"asset-tag no-select\">seamless</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag no-select\">vfx</a>"
   },
   "slug": "pattern-pack-extra",
   "images": [

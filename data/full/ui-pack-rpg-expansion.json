@@ -1,26 +1,29 @@
 {
   "title": "UI Pack (RPG Expansion)",
   "meta": {
-    "Tags": [],
-    "Files": 85,
-    "License": "Creative Commons CC0"
+    "Released": "April 20, 2014",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-04-20T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-04-20T00:00:00.000Z",
-    "updatedAt": "2014-04-20T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag\">button</a><a href=\"https://kenney.nl/assets/tag:panel\" class=\"asset-tag\">panel</a><a href=\"https://kenney.nl/assets/tag:slider\" class=\"asset-tag\">slider</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag\">rpg</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag\">interface</a>",
-    "Files": "85×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "April 20, 2014",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag no-select\">button</a><a href=\"https://kenney.nl/assets/tag:panel\" class=\"asset-tag no-select\">panel</a><a href=\"https://kenney.nl/assets/tag:slider\" class=\"asset-tag no-select\">slider</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag no-select\">rpg</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "ui-pack-rpg-expansion",
   "images": [

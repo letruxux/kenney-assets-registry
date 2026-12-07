@@ -1,31 +1,36 @@
 {
   "title": "Casino Audio",
   "meta": {
-    "Tags": [],
-    "Files": 50,
-    "License": "Creative Commons CC0"
+    "Released": "October 28, 2012",
+    "Last update 1.1": "July 22, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2012",
-      "date": "2012-10-28T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.1",
-      "description": "Small fixes",
-      "date": "2024-07-22T00:00:00.000Z"
+      "description": "1.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2012-10-28T00:00:00.000Z",
-    "updatedAt": "2024-07-22T00:00:00.000Z",
-    "version": "1.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:foley\" class=\"asset-tag\">foley</a><a href=\"https://kenney.nl/assets/tag:casino\" class=\"asset-tag\">casino</a><a href=\"https://kenney.nl/assets/tag:card\" class=\"asset-tag\">card</a><a href=\"https://kenney.nl/assets/tag:dice\" class=\"asset-tag\">dice</a><a href=\"https://kenney.nl/assets/tag:chip\" class=\"asset-tag\">chip</a>",
-    "Files": "50×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 28, 2012",
+    "Last update 1.1": "July 22, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:foley\" class=\"asset-tag no-select\">foley</a><a href=\"https://kenney.nl/assets/tag:casino\" class=\"asset-tag no-select\">casino</a><a href=\"https://kenney.nl/assets/tag:card\" class=\"asset-tag no-select\">card</a><a href=\"https://kenney.nl/assets/tag:dice\" class=\"asset-tag no-select\">dice</a><a href=\"https://kenney.nl/assets/tag:chip\" class=\"asset-tag no-select\">chip</a>"
   },
   "slug": "casino-audio",
   "images": [

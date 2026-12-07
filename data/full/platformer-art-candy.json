@@ -1,0 +1,34 @@
+{
+  "title": "Platformer Art Candy",
+  "meta": {
+    "Released": "December 6, 2013",
+    "Tags": []
+  },
+  "updates": [
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    }
+  ],
+  "_extracted": {
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
+  },
+  "_raw_meta": {
+    "Released": "December 6, 2013",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:candy\" class=\"asset-tag no-select\">candy</a>"
+  },
+  "slug": "platformer-art-candy",
+  "images": [
+    "https://kenney.nl/media/pages/assets/platformer-art-candy/f904030f6c-1677696332/preview.png",
+    "https://kenney.nl/media/pages/assets/platformer-art-candy/33bea1119a-1677696334/sample.png"
+  ],
+  "download_url": null
+}

@@ -1,26 +1,29 @@
 {
   "title": "Sci-Fi RTS",
   "meta": {
-    "Tags": [],
-    "Files": 120,
-    "License": "Creative Commons CC0"
+    "Released": "November 30, 2016",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2016",
-      "date": "2016-11-30T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2016-11-30T00:00:00.000Z",
-    "updatedAt": "2016-11-30T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a><a href=\"https://kenney.nl/assets/tag:map\" class=\"asset-tag\">map</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a><a href=\"https://kenney.nl/assets/tag:rts\" class=\"asset-tag\">rts</a><a href=\"https://kenney.nl/assets/tag:future\" class=\"asset-tag\">future</a><a href=\"https://kenney.nl/assets/tag:sci-fi\" class=\"asset-tag\">sci-fi</a>",
-    "Files": "120×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 30, 2016",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:map\" class=\"asset-tag no-select\">map</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a><a href=\"https://kenney.nl/assets/tag:rts\" class=\"asset-tag no-select\">rts</a><a href=\"https://kenney.nl/assets/tag:future\" class=\"asset-tag no-select\">future</a><a href=\"https://kenney.nl/assets/tag:sci-fi\" class=\"asset-tag no-select\">sci-fi</a>"
   },
   "slug": "sci-fi-rts",
   "images": [

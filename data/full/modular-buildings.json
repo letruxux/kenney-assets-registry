@@ -1,0 +1,43 @@
+{
+  "title": "Modular Buildings",
+  "meta": {
+    "Released": "June 3, 2016",
+    "Last update 2.1": "February 8, 2024",
+    "Tags": []
+  },
+  "updates": [
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "2.1",
+      "description": "2.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    }
+  ],
+  "_extracted": {
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
+  },
+  "_raw_meta": {
+    "Released": "June 3, 2016",
+    "Last update 2.1": "February 8, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a><a href=\"https://kenney.nl/assets/tag:house\" class=\"asset-tag no-select\">house</a><a href=\"https://kenney.nl/assets/tag:modular\" class=\"asset-tag no-select\">modular</a>"
+  },
+  "slug": "modular-buildings",
+  "images": [
+    "https://kenney.nl/media/pages/assets/modular-buildings/112b9282f1-1707397420/preview.png",
+    "https://kenney.nl/media/pages/assets/modular-buildings/a8ba169e6c-1707397432/preview-variation-b.png",
+    "https://kenney.nl/media/pages/assets/modular-buildings/12ff94e952-1707397433/preview-variation-a.png",
+    "https://kenney.nl/media/pages/assets/modular-buildings/cbda060603-1707397438/sample.png"
+  ],
+  "download_url": null
+}

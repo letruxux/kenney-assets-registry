@@ -1,28 +1,29 @@
 {
   "title": "Pixel Platformer Blocks",
   "meta": {
-    "Tags": [],
-    "Tile size": "18 × 18",
-    "Files": 80,
-    "License": "Creative Commons CC0"
+    "Released": "November 28, 2021",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2021",
-      "date": "2021-11-28T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2021-11-28T00:00:00.000Z",
-    "updatedAt": "2021-11-28T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:blocks\" class=\"asset-tag\">blocks</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:18\">18 × 18</a>",
-    "Files": "80×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 28, 2021",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:blocks\" class=\"asset-tag no-select\">blocks</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a>"
   },
   "slug": "pixel-platformer-blocks",
   "images": [

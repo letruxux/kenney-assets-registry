@@ -1,28 +1,29 @@
 {
   "title": "RPG Urban Pack",
   "meta": {
-    "Tags": [],
-    "Tile size": "16 × 16",
-    "Files": 480,
-    "License": "Creative Commons CC0"
+    "Released": "January 5, 2019",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2019",
-      "date": "2019-01-05T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2019-01-05T00:00:00.000Z",
-    "updatedAt": "2019-01-05T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag\">rpg</a><a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag\">city</a><a href=\"https://kenney.nl/assets/tag:urban\" class=\"asset-tag\">urban</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag\">character</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:16\">16 × 16</a>",
-    "Files": "480×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "January 5, 2019",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag no-select\">rpg</a><a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a><a href=\"https://kenney.nl/assets/tag:urban\" class=\"asset-tag no-select\">urban</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a>"
   },
   "slug": "rpg-urban-pack",
   "images": [

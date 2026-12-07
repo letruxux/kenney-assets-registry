@@ -1,28 +1,29 @@
 {
   "title": "Platformer Art Pixel",
   "meta": {
-    "Tags": [],
-    "Tile size": "21 × 21",
-    "Files": 900,
-    "License": "Creative Commons CC0"
+    "Released": "January 16, 2014",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-01-16T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-01-16T00:00:00.000Z",
-    "updatedAt": "2014-01-16T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag\">oopi</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:21\">21 × 21</a>",
-    "Files": "900×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "January 16, 2014",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag no-select\">oopi</a>"
   },
   "slug": "platformer-art-pixel",
   "images": [

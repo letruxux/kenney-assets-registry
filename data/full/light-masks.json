@@ -1,0 +1,33 @@
+{
+  "title": "Light Masks",
+  "meta": {
+    "Released": "April 8, 2026",
+    "Tags": []
+  },
+  "updates": [
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    }
+  ],
+  "_extracted": {
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
+  },
+  "_raw_meta": {
+    "Released": "April 8, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:light\" class=\"asset-tag no-select\">light</a><a href=\"https://kenney.nl/assets/tag:shader\" class=\"asset-tag no-select\">shader</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag no-select\">vfx</a><a href=\"https://kenney.nl/assets/tag:cookie\" class=\"asset-tag no-select\">cookie</a>"
+  },
+  "slug": "light-masks",
+  "images": [
+    "https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png"
+  ],
+  "download_url": null
+}

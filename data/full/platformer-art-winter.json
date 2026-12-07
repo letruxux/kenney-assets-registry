@@ -1,26 +1,29 @@
 {
   "title": "Platformer Art Winter",
   "meta": {
-    "Tags": [],
-    "Files": 100,
-    "License": "Creative Commons CC0"
+    "Released": "December 5, 2013",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2013",
-      "date": "2013-12-05T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2013-12-05T00:00:00.000Z",
-    "updatedAt": "2013-12-05T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a><a href=\"https://kenney.nl/assets/tag:winter\" class=\"asset-tag\">winter</a>",
-    "Files": "100×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "December 5, 2013",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:winter\" class=\"asset-tag no-select\">winter</a>"
   },
   "slug": "platformer-art-winter",
   "images": [

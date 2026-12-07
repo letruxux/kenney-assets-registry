@@ -1,33 +1,36 @@
 {
   "title": "Input Prompts Pixel 1-Bit",
   "meta": {
-    "Tags": [],
-    "Tile size": "16 × 16",
-    "Files": 800,
-    "License": "Creative Commons CC0"
+    "Released": "August 16, 2022",
+    "Last update 1.1": "February 4, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-08-16T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.1",
-      "description": "Fixed small issue",
-      "date": "2024-02-04T00:00:00.000Z"
+      "description": "1.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-08-16T00:00:00.000Z",
-    "updatedAt": "2024-02-04T00:00:00.000Z",
-    "version": "1.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a><a href=\"https://kenney.nl/assets/tag:input\" class=\"asset-tag\">input</a><a href=\"https://kenney.nl/assets/tag:prompt\" class=\"asset-tag\">prompt</a><a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag\">button</a><a href=\"https://kenney.nl/assets/tag:gamepad\" class=\"asset-tag\">gamepad</a><a href=\"https://kenney.nl/assets/tag:control\" class=\"asset-tag\">control</a><a href=\"https://kenney.nl/assets/tag:1-bit\" class=\"asset-tag\">1-bit</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag\">interface</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:16\">16 × 16</a>",
-    "Files": "800×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "August 16, 2022",
+    "Last update 1.1": "February 4, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:input\" class=\"asset-tag no-select\">input</a><a href=\"https://kenney.nl/assets/tag:prompt\" class=\"asset-tag no-select\">prompt</a><a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag no-select\">button</a><a href=\"https://kenney.nl/assets/tag:gamepad\" class=\"asset-tag no-select\">gamepad</a><a href=\"https://kenney.nl/assets/tag:control\" class=\"asset-tag no-select\">control</a><a href=\"https://kenney.nl/assets/tag:1-bit\" class=\"asset-tag no-select\">1-bit</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "input-prompts-pixel-1-bit",
   "images": [

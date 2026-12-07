@@ -1,31 +1,36 @@
 {
   "title": "UI Pack",
   "meta": {
-    "Tags": [],
-    "Files": 430,
-    "License": "Creative Commons CC0"
+    "Released": "February 24, 2014",
+    "Last update 2.0": "June 12, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-02-24T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Completely remade",
-      "date": "2024-06-12T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-02-24T00:00:00.000Z",
-    "updatedAt": "2024-06-12T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag\">button</a><a href=\"https://kenney.nl/assets/tag:panel\" class=\"asset-tag\">panel</a><a href=\"https://kenney.nl/assets/tag:slider\" class=\"asset-tag\">slider</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag\">interface</a>",
-    "Files": "430×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "February 24, 2014",
+    "Last update 2.0": "June 12, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag no-select\">button</a><a href=\"https://kenney.nl/assets/tag:panel\" class=\"asset-tag no-select\">panel</a><a href=\"https://kenney.nl/assets/tag:slider\" class=\"asset-tag no-select\">slider</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "ui-pack",
   "images": [

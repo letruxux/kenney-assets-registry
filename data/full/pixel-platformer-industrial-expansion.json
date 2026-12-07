@@ -1,28 +1,29 @@
 {
   "title": "Pixel Platformer Industrial Expansion",
   "meta": {
-    "Tags": [],
-    "Tile size": "18 × 18",
-    "Files": 110,
-    "License": "Creative Commons CC0"
+    "Released": "November 5, 2022",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-11-05T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-11-05T00:00:00.000Z",
-    "updatedAt": "2022-11-05T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:industrial\" class=\"asset-tag\">industrial</a><a href=\"https://kenney.nl/assets/tag:metal\" class=\"asset-tag\">metal</a><a href=\"https://kenney.nl/assets/tag:construction\" class=\"asset-tag\">construction</a><a href=\"https://kenney.nl/assets/tag:factory\" class=\"asset-tag\">factory</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:18\">18 × 18</a>",
-    "Files": "110×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 5, 2022",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:industrial\" class=\"asset-tag no-select\">industrial</a><a href=\"https://kenney.nl/assets/tag:metal\" class=\"asset-tag no-select\">metal</a><a href=\"https://kenney.nl/assets/tag:construction\" class=\"asset-tag no-select\">construction</a><a href=\"https://kenney.nl/assets/tag:factory\" class=\"asset-tag no-select\">factory</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a>"
   },
   "slug": "pixel-platformer-industrial-expansion",
   "images": [

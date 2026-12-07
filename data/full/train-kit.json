@@ -1,31 +1,36 @@
 {
   "title": "Train Kit",
   "meta": {
-    "Tags": [],
-    "Files": 100,
-    "License": "Creative Commons CC0"
+    "Released": "July 31, 2024",
+    "Last update 1.1": "September 22, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2024",
-      "date": "2024-07-31T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.1",
-      "description": "Added tracks",
-      "date": "2024-09-22T00:00:00.000Z"
+      "description": "1.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2024-07-31T00:00:00.000Z",
-    "updatedAt": "2024-09-22T00:00:00.000Z",
-    "version": "1.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:train\" class=\"asset-tag\">train</a><a href=\"https://kenney.nl/assets/tag:tram\" class=\"asset-tag\">tram</a><a href=\"https://kenney.nl/assets/tag:trolley\" class=\"asset-tag\">trolley</a><a href=\"https://kenney.nl/assets/tag:track\" class=\"asset-tag\">track</a><a href=\"https://kenney.nl/assets/tag:railroad\" class=\"asset-tag\">railroad</a><a href=\"https://kenney.nl/assets/tag:rail\" class=\"asset-tag\">rail</a>",
-    "Files": "100×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 31, 2024",
+    "Last update 1.1": "September 22, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:train\" class=\"asset-tag no-select\">train</a><a href=\"https://kenney.nl/assets/tag:tram\" class=\"asset-tag no-select\">tram</a><a href=\"https://kenney.nl/assets/tag:trolley\" class=\"asset-tag no-select\">trolley</a><a href=\"https://kenney.nl/assets/tag:track\" class=\"asset-tag no-select\">track</a><a href=\"https://kenney.nl/assets/tag:railroad\" class=\"asset-tag no-select\">railroad</a><a href=\"https://kenney.nl/assets/tag:rail\" class=\"asset-tag no-select\">rail</a>"
   },
   "slug": "train-kit",
   "images": [

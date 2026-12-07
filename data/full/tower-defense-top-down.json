@@ -1,26 +1,29 @@
 {
   "title": "Tower Defense (Top-Down)",
   "meta": {
-    "Tags": [],
-    "Files": 300,
-    "License": "Creative Commons CC0"
+    "Released": "July 29, 2016",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2016",
-      "date": "2016-07-29T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2016-07-29T00:00:00.000Z",
-    "updatedAt": "2016-07-29T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag\">top-down</a><a href=\"https://kenney.nl/assets/tag:defense\" class=\"asset-tag\">defense</a><a href=\"https://kenney.nl/assets/tag:tower\" class=\"asset-tag\">tower</a><a href=\"https://kenney.nl/assets/tag:weapon\" class=\"asset-tag\">weapon</a>",
-    "Files": "300×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 29, 2016",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag no-select\">top-down</a><a href=\"https://kenney.nl/assets/tag:defense\" class=\"asset-tag no-select\">defense</a><a href=\"https://kenney.nl/assets/tag:tower\" class=\"asset-tag no-select\">tower</a><a href=\"https://kenney.nl/assets/tag:weapon\" class=\"asset-tag no-select\">weapon</a>"
   },
   "slug": "tower-defense-top-down",
   "images": [

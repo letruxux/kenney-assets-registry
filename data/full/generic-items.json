@@ -1,26 +1,29 @@
 {
   "title": "Generic Items",
   "meta": {
-    "Tags": [],
-    "Files": 160,
-    "License": "Creative Commons CC0"
+    "Released": "July 18, 2016",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2016",
-      "date": "2016-07-18T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2016-07-18T00:00:00.000Z",
-    "updatedAt": "2016-07-18T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:items\" class=\"asset-tag\">items</a><a href=\"https://kenney.nl/assets/tag:tools\" class=\"asset-tag\">tools</a><a href=\"https://kenney.nl/assets/tag:household\" class=\"asset-tag\">household</a>",
-    "Files": "160×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 18, 2016",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:items\" class=\"asset-tag no-select\">items</a><a href=\"https://kenney.nl/assets/tag:tools\" class=\"asset-tag no-select\">tools</a><a href=\"https://kenney.nl/assets/tag:household\" class=\"asset-tag no-select\">household</a>"
   },
   "slug": "generic-items",
   "images": [

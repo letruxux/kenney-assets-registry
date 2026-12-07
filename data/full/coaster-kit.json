@@ -1,26 +1,29 @@
 {
   "title": "Coaster Kit",
   "meta": {
-    "Tags": [],
-    "Files": 180,
-    "License": "Creative Commons CC0"
+    "Released": "November 13, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2024",
-      "date": "2024-11-13T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2024-11-13T00:00:00.000Z",
-    "updatedAt": "2024-11-13T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:rollercoaster\" class=\"asset-tag\">rollercoaster</a><a href=\"https://kenney.nl/assets/tag:coaster\" class=\"asset-tag\">coaster</a><a href=\"https://kenney.nl/assets/tag:theme park\" class=\"asset-tag\">theme park</a><a href=\"https://kenney.nl/assets/tag:attraction\" class=\"asset-tag\">attraction</a><a href=\"https://kenney.nl/assets/tag:ride\" class=\"asset-tag\">ride</a><a href=\"https://kenney.nl/assets/tag:track\" class=\"asset-tag\">track</a>",
-    "Files": "180×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 13, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:rollercoaster\" class=\"asset-tag no-select\">rollercoaster</a><a href=\"https://kenney.nl/assets/tag:coaster\" class=\"asset-tag no-select\">coaster</a><a href=\"https://kenney.nl/assets/tag:theme park\" class=\"asset-tag no-select\">theme park</a><a href=\"https://kenney.nl/assets/tag:attraction\" class=\"asset-tag no-select\">attraction</a><a href=\"https://kenney.nl/assets/tag:ride\" class=\"asset-tag no-select\">ride</a><a href=\"https://kenney.nl/assets/tag:track\" class=\"asset-tag no-select\">track</a>"
   },
   "slug": "coaster-kit",
   "images": [

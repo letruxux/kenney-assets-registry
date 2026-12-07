@@ -1,26 +1,29 @@
 {
   "title": "Jumper Pack",
   "meta": {
-    "Tags": [],
-    "Files": 110,
-    "License": "Creative Commons CC0"
+    "Released": "August 3, 2015",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2015",
-      "date": "2015-08-03T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2015-08-03T00:00:00.000Z",
-    "updatedAt": "2015-08-03T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag\">character</a>",
-    "Files": "110×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "August 3, 2015",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a>"
   },
   "slug": "jumper-pack",
   "images": [

@@ -1,26 +1,29 @@
 {
   "title": "Medals",
   "meta": {
-    "Tags": [],
-    "Files": 27,
-    "License": "Creative Commons CC0"
+    "Released": "May 19, 2013",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2013",
-      "date": "2013-05-19T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2013-05-19T00:00:00.000Z",
-    "updatedAt": "2013-05-19T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:medal\" class=\"asset-tag\">medal</a><a href=\"https://kenney.nl/assets/tag:award\" class=\"asset-tag\">award</a><a href=\"https://kenney.nl/assets/tag:ribbon\" class=\"asset-tag\">ribbon</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag\">interface</a>",
-    "Files": "27×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "May 19, 2013",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:medal\" class=\"asset-tag no-select\">medal</a><a href=\"https://kenney.nl/assets/tag:award\" class=\"asset-tag no-select\">award</a><a href=\"https://kenney.nl/assets/tag:ribbon\" class=\"asset-tag no-select\">ribbon</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "medals",
   "images": [

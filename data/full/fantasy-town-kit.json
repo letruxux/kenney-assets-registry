@@ -1,35 +1,36 @@
 {
   "title": "Fantasy Town Kit",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎨Variation(s)"
-    ],
-    "Files": 160,
-    "License": "Creative Commons CC0"
+    "Released": "June 3, 2022",
+    "Last update 2.0": "August 3, 2025",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-06-03T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Completely remade",
-      "date": "2025-08-03T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-06-03T00:00:00.000Z",
-    "updatedAt": "2025-08-03T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag\">medieval</a><a href=\"https://kenney.nl/assets/tag:wall\" class=\"asset-tag\">wall</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag\">town</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "160×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "June 3, 2022",
+    "Last update 2.0": "August 3, 2025",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag no-select\">medieval</a><a href=\"https://kenney.nl/assets/tag:wall\" class=\"asset-tag no-select\">wall</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a>"
   },
   "slug": "fantasy-town-kit",
   "images": [

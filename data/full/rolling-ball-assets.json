@@ -1,26 +1,29 @@
 {
   "title": "Rolling Ball Assets",
   "meta": {
-    "Tags": [],
-    "Files": 60,
-    "License": "Creative Commons CC0"
+    "Released": "December 11, 2020",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2020",
-      "date": "2020-12-11T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2020-12-11T00:00:00.000Z",
-    "updatedAt": "2020-12-11T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:ball\" class=\"asset-tag\">ball</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag\">top-down</a>",
-    "Files": "60×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "December 11, 2020",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:ball\" class=\"asset-tag no-select\">ball</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag no-select\">top-down</a>"
   },
   "slug": "rolling-ball-assets",
   "images": [

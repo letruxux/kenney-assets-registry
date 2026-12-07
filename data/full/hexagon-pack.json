@@ -1,26 +1,29 @@
 {
   "title": "Hexagon Pack",
   "meta": {
-    "Tags": [],
-    "Files": 310,
-    "License": "Creative Commons CC0"
+    "Released": "October 28, 2015",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2015",
-      "date": "2015-10-28T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2015-10-28T00:00:00.000Z",
-    "updatedAt": "2015-10-28T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a><a href=\"https://kenney.nl/assets/tag:hexagon\" class=\"asset-tag\">hexagon</a><a href=\"https://kenney.nl/assets/tag:nature\" class=\"asset-tag\">nature</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a>",
-    "Files": "310×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 28, 2015",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:hexagon\" class=\"asset-tag no-select\">hexagon</a><a href=\"https://kenney.nl/assets/tag:nature\" class=\"asset-tag no-select\">nature</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a>"
   },
   "slug": "hexagon-pack",
   "images": [

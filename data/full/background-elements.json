@@ -1,26 +1,29 @@
 {
   "title": "Background Elements",
   "meta": {
-    "Tags": [],
-    "Files": 110,
-    "License": "Creative Commons CC0"
+    "Released": "February 4, 2015",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2015",
-      "date": "2015-02-04T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2015-02-04T00:00:00.000Z",
-    "updatedAt": "2015-02-04T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:background\" class=\"asset-tag\">background</a>",
-    "Files": "110×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "February 4, 2015",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:background\" class=\"asset-tag no-select\">background</a>"
   },
   "slug": "background-elements",
   "images": [

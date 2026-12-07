@@ -1,26 +1,29 @@
 {
   "title": "Sketch Town Expansion",
   "meta": {
-    "Tags": [],
-    "Files": 230,
-    "License": "Creative Commons CC0"
+    "Released": "April 13, 2022",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-04-13T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-04-13T00:00:00.000Z",
-    "updatedAt": "2022-04-13T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:isometric\" class=\"asset-tag\">isometric</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag\">rpg</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag\">town</a>",
-    "Files": "230×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "April 13, 2022",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:isometric\" class=\"asset-tag no-select\">isometric</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag no-select\">rpg</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a>"
   },
   "slug": "sketch-town-expansion",
   "images": [

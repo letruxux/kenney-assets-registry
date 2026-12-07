@@ -1,26 +1,29 @@
 {
   "title": "RPG Audio",
   "meta": {
-    "Tags": [],
-    "Files": 50,
-    "License": "Creative Commons CC0"
+    "Released": "March 17, 2014",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-03-17T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-03-17T00:00:00.000Z",
-    "updatedAt": "2014-03-17T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:foley\" class=\"asset-tag\">foley</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag\">rpg</a><a href=\"https://kenney.nl/assets/tag:footstep\" class=\"asset-tag\">footstep</a><a href=\"https://kenney.nl/assets/tag:weapon\" class=\"asset-tag\">weapon</a>",
-    "Files": "50×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "March 17, 2014",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:foley\" class=\"asset-tag no-select\">foley</a><a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag no-select\">rpg</a><a href=\"https://kenney.nl/assets/tag:footstep\" class=\"asset-tag no-select\">footstep</a><a href=\"https://kenney.nl/assets/tag:weapon\" class=\"asset-tag no-select\">weapon</a>"
   },
   "slug": "rpg-audio",
   "images": [

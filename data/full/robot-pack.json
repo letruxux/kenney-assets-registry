@@ -1,26 +1,29 @@
 {
   "title": "Robot Pack",
   "meta": {
-    "Tags": [],
-    "Files": 50,
-    "License": "Creative Commons CC0"
+    "Released": "April 6, 2015",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2015",
-      "date": "2015-04-06T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2015-04-06T00:00:00.000Z",
-    "updatedAt": "2015-04-06T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:robot\" class=\"asset-tag\">robot</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag\">character</a>",
-    "Files": "50×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "April 6, 2015",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:robot\" class=\"asset-tag no-select\">robot</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a>"
   },
   "slug": "robot-pack",
   "images": [

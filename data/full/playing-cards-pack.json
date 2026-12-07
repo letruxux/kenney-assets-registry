@@ -1,26 +1,29 @@
 {
   "title": "Playing Cards Pack",
   "meta": {
-    "Tags": [],
-    "Files": 270,
-    "License": "Creative Commons CC0"
+    "Released": "December 1, 2020",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2020",
-      "date": "2020-12-01T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2020-12-01T00:00:00.000Z",
-    "updatedAt": "2020-12-01T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a><a href=\"https://kenney.nl/assets/tag:cards\" class=\"asset-tag\">cards</a><a href=\"https://kenney.nl/assets/tag:boardgame\" class=\"asset-tag\">boardgame</a><a href=\"https://kenney.nl/assets/tag:dice\" class=\"asset-tag\">dice</a>",
-    "Files": "270×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "December 1, 2020",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:cards\" class=\"asset-tag no-select\">cards</a><a href=\"https://kenney.nl/assets/tag:boardgame\" class=\"asset-tag no-select\">boardgame</a><a href=\"https://kenney.nl/assets/tag:dice\" class=\"asset-tag no-select\">dice</a>"
   },
   "slug": "playing-cards-pack",
   "images": [

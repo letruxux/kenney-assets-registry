@@ -1,31 +1,36 @@
 {
   "title": "Retro Fantasy Kit",
   "meta": {
-    "Tags": [],
-    "Files": 100,
-    "License": "Creative Commons CC0"
+    "Released": "July 1, 2021",
+    "Last update 2.0": "February 19, 2025",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2021",
-      "date": "2021-07-01T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Additional objects",
-      "date": "2025-02-19T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2021-07-01T00:00:00.000Z",
-    "updatedAt": "2025-02-19T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:retro\" class=\"asset-tag\">retro</a><a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag\">medieval</a><a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag\">castle</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag\">town</a>",
-    "Files": "100×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 1, 2021",
+    "Last update 2.0": "February 19, 2025",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:retro\" class=\"asset-tag no-select\">retro</a><a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag no-select\">medieval</a><a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag no-select\">castle</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a>"
   },
   "slug": "retro-fantasy-kit",
   "images": [

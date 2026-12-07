@@ -1,26 +1,29 @@
 {
   "title": "Yellow Paint Pack",
   "meta": {
-    "Tags": [],
-    "Files": 10,
-    "License": "Creative Commons CC0"
+    "Released": "February 11, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2024",
-      "date": "2024-02-11T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2024-02-11T00:00:00.000Z",
-    "updatedAt": "2024-02-11T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:yellow\" class=\"asset-tag\">yellow</a><a href=\"https://kenney.nl/assets/tag:paint\" class=\"asset-tag\">paint</a>",
-    "Files": "10×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "February 11, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:yellow\" class=\"asset-tag no-select\">yellow</a><a href=\"https://kenney.nl/assets/tag:paint\" class=\"asset-tag no-select\">paint</a>"
   },
   "slug": "yellow-paint-pack",
   "images": [

@@ -1,41 +1,36 @@
 {
   "title": "Mini Shop",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎞️Animation",
-      "🎨Variation(s)"
-    ],
-    "Files": 30,
-    "License": "Creative Commons CC0"
+    "Released": "October 25, 2024",
+    "Last update 2.1": "November 3, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2024",
-      "date": "2024-10-25T00:00:00.000Z"
-    },
-    {
-      "name": "2.0",
-      "description": "Completely remade",
-      "date": "2026-11-02T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.1",
-      "description": "Floor textures",
-      "date": "2026-11-03T00:00:00.000Z"
+      "description": "2.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2024-10-25T00:00:00.000Z",
-    "updatedAt": "2026-11-03T00:00:00.000Z",
-    "version": "2.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:shop\" class=\"asset-tag\">shop</a><a href=\"https://kenney.nl/assets/tag:market\" class=\"asset-tag\">market</a><a href=\"https://kenney.nl/assets/tag:supermarket\" class=\"asset-tag\">supermarket</a><a href=\"https://kenney.nl/assets/tag:store\" class=\"asset-tag\">store</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎞️</span>Animation</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "30×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 25, 2024",
+    "Last update 2.1": "November 3, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:shop\" class=\"asset-tag no-select\">shop</a><a href=\"https://kenney.nl/assets/tag:market\" class=\"asset-tag no-select\">market</a><a href=\"https://kenney.nl/assets/tag:supermarket\" class=\"asset-tag no-select\">supermarket</a><a href=\"https://kenney.nl/assets/tag:store\" class=\"asset-tag no-select\">store</a>"
   },
   "slug": "mini-shop",
   "images": [

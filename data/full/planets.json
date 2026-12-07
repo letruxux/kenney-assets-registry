@@ -1,26 +1,29 @@
 {
   "title": "Planets",
   "meta": {
-    "Tags": [],
-    "Files": 50,
-    "License": "Creative Commons CC0"
+    "Released": "July 28, 2022",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-07-28T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-07-28T00:00:00.000Z",
-    "updatedAt": "2022-07-28T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:planet\" class=\"asset-tag\">planet</a><a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag\">space</a><a href=\"https://kenney.nl/assets/tag:galaxy\" class=\"asset-tag\">galaxy</a>",
-    "Files": "50×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 28, 2022",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:planet\" class=\"asset-tag no-select\">planet</a><a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag no-select\">space</a><a href=\"https://kenney.nl/assets/tag:galaxy\" class=\"asset-tag no-select\">galaxy</a>"
   },
   "slug": "planets",
   "images": [

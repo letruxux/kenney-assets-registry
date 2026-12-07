@@ -1,26 +1,29 @@
 {
   "title": "Top-down Tanks Remastered",
   "meta": {
-    "Tags": [],
-    "Files": 180,
-    "License": "Creative Commons CC0"
+    "Released": "November 2, 2017",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2017",
-      "date": "2017-11-02T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2017-11-02T00:00:00.000Z",
-    "updatedAt": "2017-11-02T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:vehicle\" class=\"asset-tag\">vehicle</a><a href=\"https://kenney.nl/assets/tag:tank\" class=\"asset-tag\">tank</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag\">top-down</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a>",
-    "Files": "180×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 2, 2017",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:vehicle\" class=\"asset-tag no-select\">vehicle</a><a href=\"https://kenney.nl/assets/tag:tank\" class=\"asset-tag no-select\">tank</a><a href=\"https://kenney.nl/assets/tag:top-down\" class=\"asset-tag no-select\">top-down</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a>"
   },
   "slug": "top-down-tanks-remastered",
   "images": [

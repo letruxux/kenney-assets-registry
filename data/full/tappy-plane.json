@@ -1,26 +1,29 @@
 {
   "title": "Tappy Plane",
   "meta": {
-    "Tags": [],
-    "Files": 75,
-    "License": "Creative Commons CC0"
+    "Released": "February 14, 2014",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-02-14T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-02-14T00:00:00.000Z",
-    "updatedAt": "2014-02-14T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:landscape\" class=\"asset-tag\">landscape</a><a href=\"https://kenney.nl/assets/tag:plane\" class=\"asset-tag\">plane</a><a href=\"https://kenney.nl/assets/tag:flight\" class=\"asset-tag\">flight</a><a href=\"https://kenney.nl/assets/tag:side\" class=\"asset-tag\">side</a>",
-    "Files": "75×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "February 14, 2014",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:landscape\" class=\"asset-tag no-select\">landscape</a><a href=\"https://kenney.nl/assets/tag:plane\" class=\"asset-tag no-select\">plane</a><a href=\"https://kenney.nl/assets/tag:flight\" class=\"asset-tag no-select\">flight</a><a href=\"https://kenney.nl/assets/tag:side\" class=\"asset-tag no-select\">side</a>"
   },
   "slug": "tappy-plane",
   "images": [

@@ -1,28 +1,29 @@
 {
   "title": "1-Bit Platformer Pack",
   "meta": {
-    "Tags": [],
-    "Tile size": "16 × 16",
-    "Files": 400,
-    "License": "Creative Commons CC0"
+    "Released": "November 2, 2021",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2021",
-      "date": "2021-11-02T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2021-11-02T00:00:00.000Z",
-    "updatedAt": "2021-11-02T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:1-bit\" class=\"asset-tag\">1-bit</a><a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag\">character</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a><a href=\"https://kenney.nl/assets/tag:terrain\" class=\"asset-tag\">terrain</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:16\">16 × 16</a>",
-    "Files": "400×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 2, 2021",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:1-bit\" class=\"asset-tag no-select\">1-bit</a><a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:terrain\" class=\"asset-tag no-select\">terrain</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a>"
   },
   "slug": "1-bit-platformer-pack",
   "images": [

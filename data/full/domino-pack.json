@@ -1,26 +1,29 @@
 {
   "title": "Domino Pack",
   "meta": {
-    "Tags": [],
-    "Files": 30,
-    "License": "Creative Commons CC0"
+    "Released": "August 2, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2026",
-      "date": "2026-08-02T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2026-08-02T00:00:00.000Z",
-    "updatedAt": "2026-08-02T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:domino\" class=\"asset-tag\">domino</a><a href=\"https://kenney.nl/assets/tag:boardgame\" class=\"asset-tag\">boardgame</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a>",
-    "Files": "30×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "August 2, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:domino\" class=\"asset-tag no-select\">domino</a><a href=\"https://kenney.nl/assets/tag:boardgame\" class=\"asset-tag no-select\">boardgame</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a>"
   },
   "slug": "domino-pack",
   "images": [

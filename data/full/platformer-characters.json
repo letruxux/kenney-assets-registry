@@ -1,26 +1,29 @@
 {
   "title": "Platformer Characters",
   "meta": {
-    "Tags": [],
-    "Files": 150,
-    "License": "Creative Commons CC0"
+    "Released": "January 10, 2017",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2017",
-      "date": "2017-01-10T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2017-01-10T00:00:00.000Z",
-    "updatedAt": "2017-01-10T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag\">character</a><a href=\"https://kenney.nl/assets/tag:zombie\" class=\"asset-tag\">zombie</a>",
-    "Files": "150×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "January 10, 2017",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a><a href=\"https://kenney.nl/assets/tag:zombie\" class=\"asset-tag no-select\">zombie</a>"
   },
   "slug": "platformer-characters",
   "images": [

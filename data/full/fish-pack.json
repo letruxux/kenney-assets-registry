@@ -1,31 +1,36 @@
 {
   "title": "Fish Pack",
   "meta": {
-    "Tags": [],
-    "Files": 120,
-    "License": "Creative Commons CC0"
+    "Released": "November 28, 2017",
+    "Last update 2.0": "May 14, 2025",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2017",
-      "date": "2017-11-28T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Added separate vector files",
-      "date": "2025-05-14T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2017-11-28T00:00:00.000Z",
-    "updatedAt": "2025-05-14T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:fish\" class=\"asset-tag\">fish</a><a href=\"https://kenney.nl/assets/tag:underwater\" class=\"asset-tag\">underwater</a><a href=\"https://kenney.nl/assets/tag:animal\" class=\"asset-tag\">animal</a>",
-    "Files": "120×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 28, 2017",
+    "Last update 2.0": "May 14, 2025",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:fish\" class=\"asset-tag no-select\">fish</a><a href=\"https://kenney.nl/assets/tag:underwater\" class=\"asset-tag no-select\">underwater</a><a href=\"https://kenney.nl/assets/tag:animal\" class=\"asset-tag no-select\">animal</a>"
   },
   "slug": "fish-pack",
   "images": [

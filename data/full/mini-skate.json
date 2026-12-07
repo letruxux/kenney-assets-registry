@@ -1,41 +1,36 @@
 {
   "title": "Mini Skate",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎞️Animation",
-      "🎨Variation(s)"
-    ],
-    "Files": 40,
-    "License": "Creative Commons CC0"
+    "Released": "August 27, 2023",
+    "Last update 2.0": "October 12, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2023",
-      "date": "2023-08-27T00:00:00.000Z"
-    },
-    {
-      "name": "1.2",
-      "description": "Character rig(s)",
-      "date": "2024-02-29T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Remade, new content added",
-      "date": "2026-10-12T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2023-08-27T00:00:00.000Z",
-    "updatedAt": "2026-10-12T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:skateboard\" class=\"asset-tag\">skateboard</a><a href=\"https://kenney.nl/assets/tag:park\" class=\"asset-tag\">park</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎞️</span>Animation</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "40×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "August 27, 2023",
+    "Last update 2.0": "October 12, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:skateboard\" class=\"asset-tag no-select\">skateboard</a><a href=\"https://kenney.nl/assets/tag:park\" class=\"asset-tag no-select\">park</a>"
   },
   "slug": "mini-skate",
   "images": [

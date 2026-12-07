@@ -1,41 +1,36 @@
 {
   "title": "Car Kit",
   "meta": {
-    "Tags": [],
-    "Files": 45,
-    "License": "Creative Commons CC0"
+    "Released": "July 24, 2022",
+    "Last update 3.1": "April 2, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-07-24T00:00:00.000Z"
-    },
-    {
-      "name": "2.0",
-      "description": "Completely remade, added debris",
-      "date": "2024-05-01T00:00:00.000Z"
-    },
-    {
-      "name": "3.0",
-      "description": "Added kart racers",
-      "date": "2026-01-23T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "3.1",
-      "description": "Fixed character colors",
-      "date": "2026-04-02T00:00:00.000Z"
+      "description": "3.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-07-24T00:00:00.000Z",
-    "updatedAt": "2026-04-02T00:00:00.000Z",
-    "version": "3.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:car\" class=\"asset-tag\">car</a><a href=\"https://kenney.nl/assets/tag:vehicle\" class=\"asset-tag\">vehicle</a><a href=\"https://kenney.nl/assets/tag:transportation\" class=\"asset-tag\">transportation</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag\">oopi</a>",
-    "Files": "45×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 24, 2022",
+    "Last update 3.1": "April 2, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:car\" class=\"asset-tag no-select\">car</a><a href=\"https://kenney.nl/assets/tag:vehicle\" class=\"asset-tag no-select\">vehicle</a><a href=\"https://kenney.nl/assets/tag:transportation\" class=\"asset-tag no-select\">transportation</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag no-select\">oopi</a>"
   },
   "slug": "car-kit",
   "images": [

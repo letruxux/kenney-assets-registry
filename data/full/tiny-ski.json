@@ -1,28 +1,29 @@
 {
   "title": "Tiny Ski",
   "meta": {
-    "Tags": [],
-    "Tile size": "16 × 16",
-    "Files": 130,
-    "License": "Creative Commons CC0"
+    "Released": "March 30, 2023",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2023",
-      "date": "2023-03-30T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2023-03-30T00:00:00.000Z",
-    "updatedAt": "2023-03-30T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:ski\" class=\"asset-tag\">ski</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a><a href=\"https://kenney.nl/assets/tag:sports\" class=\"asset-tag\">sports</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:16\">16 × 16</a>",
-    "Files": "130×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "March 30, 2023",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:ski\" class=\"asset-tag no-select\">ski</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:sports\" class=\"asset-tag no-select\">sports</a>"
   },
   "slug": "tiny-ski",
   "images": [

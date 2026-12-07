@@ -1,0 +1,40 @@
+{
+  "title": "Cube Pets",
+  "meta": {
+    "Released": "March 13, 2026",
+    "Last update 2.0": "March 26, 2026",
+    "Tags": []
+  },
+  "updates": [
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "2.0",
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    }
+  ],
+  "_extracted": {
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
+  },
+  "_raw_meta": {
+    "Released": "March 13, 2026",
+    "Last update 2.0": "March 26, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:pet\" class=\"asset-tag no-select\">pet</a><a href=\"https://kenney.nl/assets/tag:animal\" class=\"asset-tag no-select\">animal</a><a href=\"https://kenney.nl/assets/tag:dog\" class=\"asset-tag no-select\">dog</a><a href=\"https://kenney.nl/assets/tag:cat\" class=\"asset-tag no-select\">cat</a>"
+  },
+  "slug": "cube-pets",
+  "images": [
+    "https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png"
+  ],
+  "download_url": null
+}

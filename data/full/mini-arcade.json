@@ -1,41 +1,36 @@
 {
   "title": "Mini Arcade",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎞️Animation",
-      "🎨Variation(s)"
-    ],
-    "Files": 20,
-    "License": "Creative Commons CC0"
+    "Released": "July 3, 2024",
+    "Last update 1.2": "July 22, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2024",
-      "date": "2024-07-03T00:00:00.000Z"
-    },
-    {
-      "name": "1.1",
-      "description": "Small changes",
-      "date": "2024-07-05T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.2",
-      "description": "Small fixes",
-      "date": "2024-07-22T00:00:00.000Z"
+      "description": "1.2",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2024-07-03T00:00:00.000Z",
-    "updatedAt": "2024-07-22T00:00:00.000Z",
-    "version": "1.2"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:arcade\" class=\"asset-tag\">arcade</a><a href=\"https://kenney.nl/assets/tag:game\" class=\"asset-tag\">game</a><a href=\"https://kenney.nl/assets/tag:machine\" class=\"asset-tag\">machine</a><a href=\"https://kenney.nl/assets/tag:play\" class=\"asset-tag\">play</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎞️</span>Animation</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "20×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 3, 2024",
+    "Last update 1.2": "July 22, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:arcade\" class=\"asset-tag no-select\">arcade</a><a href=\"https://kenney.nl/assets/tag:game\" class=\"asset-tag no-select\">game</a><a href=\"https://kenney.nl/assets/tag:machine\" class=\"asset-tag no-select\">machine</a><a href=\"https://kenney.nl/assets/tag:play\" class=\"asset-tag no-select\">play</a>"
   },
   "slug": "mini-arcade",
   "images": [

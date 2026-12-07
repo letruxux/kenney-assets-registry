@@ -1,26 +1,29 @@
 {
   "title": "Splat Pack",
   "meta": {
-    "Tags": [],
-    "Files": 30,
-    "License": "Creative Commons CC0"
+    "Released": "March 16, 2022",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-03-16T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-03-16T00:00:00.000Z",
-    "updatedAt": "2022-03-16T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:splat\" class=\"asset-tag\">splat</a><a href=\"https://kenney.nl/assets/tag:texture\" class=\"asset-tag\">texture</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag\">vfx</a>",
-    "Files": "30×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "March 16, 2022",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:splat\" class=\"asset-tag no-select\">splat</a><a href=\"https://kenney.nl/assets/tag:texture\" class=\"asset-tag no-select\">texture</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag no-select\">vfx</a>"
   },
   "slug": "splat-pack",
   "images": [

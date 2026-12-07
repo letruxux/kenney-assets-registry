@@ -1,0 +1,43 @@
+{
+  "title": "Road Block Kit",
+  "meta": {
+    "Released": "September 25, 2015",
+    "Last update 2.0": "December 7, 2026",
+    "Tags": []
+  },
+  "updates": [
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "2.0",
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    }
+  ],
+  "_extracted": {
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
+  },
+  "_raw_meta": {
+    "Released": "September 25, 2015",
+    "Last update 2.0": "December 7, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:road\" class=\"asset-tag no-select\">road</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a>"
+  },
+  "slug": "road-block-kit",
+  "images": [
+    "https://kenney.nl/media/pages/assets/road-block-kit/52c7847ca2-1796645447/preview.png",
+    "https://kenney.nl/media/pages/assets/road-block-kit/e5c405674e-1796645455/sample.png",
+    "https://kenney.nl/media/pages/assets/road-block-kit/bef3ee0dbb-1796645464/preview-variation-a.png",
+    "https://kenney.nl/media/pages/assets/road-block-kit/a29b4182e6-1796645464/preview-variation-b.png"
+  ],
+  "download_url": null
+}

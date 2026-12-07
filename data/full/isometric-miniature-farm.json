@@ -1,26 +1,29 @@
 {
   "title": "Isometric Miniature Farm",
   "meta": {
-    "Tags": [],
-    "Files": 60,
-    "License": "Creative Commons CC0"
+    "Released": "February 22, 2019",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2019",
-      "date": "2019-02-22T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2019-02-22T00:00:00.000Z",
-    "updatedAt": "2019-02-22T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:farm\" class=\"asset-tag\">farm</a><a href=\"https://kenney.nl/assets/tag:isometric\" class=\"asset-tag\">isometric</a>",
-    "Files": "60×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "February 22, 2019",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:farm\" class=\"asset-tag no-select\">farm</a><a href=\"https://kenney.nl/assets/tag:isometric\" class=\"asset-tag no-select\">isometric</a>"
   },
   "slug": "isometric-miniature-farm",
   "images": [

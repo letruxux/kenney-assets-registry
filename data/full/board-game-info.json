@@ -1,0 +1,33 @@
+{
+  "title": "Board Game Info",
+  "meta": {
+    "Released": "February 14, 2022",
+    "Tags": []
+  },
+  "updates": [
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
+    }
+  ],
+  "_extracted": {
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
+  },
+  "_raw_meta": {
+    "Released": "February 14, 2022",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:board\" class=\"asset-tag no-select\">board</a><a href=\"https://kenney.nl/assets/tag:information\" class=\"asset-tag no-select\">information</a><a href=\"https://kenney.nl/assets/tag:icon\" class=\"asset-tag no-select\">icon</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
+  },
+  "slug": "board-game-info",
+  "images": [
+    "https://kenney.nl/media/pages/assets/board-game-info/a096a78505-1674933044/preview.png"
+  ],
+  "download_url": null
+}

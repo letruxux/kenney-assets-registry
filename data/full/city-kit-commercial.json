@@ -1,40 +1,36 @@
 {
   "title": "City Kit (Commercial)",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎨Variation(s)"
-    ],
-    "Files": 50,
-    "License": "Creative Commons CC0"
+    "Released": "October 13, 2021",
+    "Last update 2.1": "July 21, 2025",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2021",
-      "date": "2021-10-13T00:00:00.000Z"
-    },
-    {
-      "name": "2.0",
-      "description": "Completely remade",
-      "date": "2025-05-17T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.1",
-      "description": "Fixed problem skyscraper E",
-      "date": "2025-07-21T00:00:00.000Z"
+      "description": "2.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2021-10-13T00:00:00.000Z",
-    "updatedAt": "2025-07-21T00:00:00.000Z",
-    "version": "2.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag\">city</a><a href=\"https://kenney.nl/assets/tag:skyscraper\" class=\"asset-tag\">skyscraper</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "50×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 13, 2021",
+    "Last update 2.1": "July 21, 2025",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a><a href=\"https://kenney.nl/assets/tag:skyscraper\" class=\"asset-tag no-select\">skyscraper</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a>"
   },
   "slug": "city-kit-commercial",
   "images": [

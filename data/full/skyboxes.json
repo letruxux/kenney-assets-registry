@@ -1,26 +1,29 @@
 {
   "title": "Skyboxes",
   "meta": {
-    "Tags": [],
-    "Files": 5,
-    "License": "Creative Commons CC0"
+    "Released": "July 15, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2026",
-      "date": "2026-07-15T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2026-07-15T00:00:00.000Z",
-    "updatedAt": "2026-07-15T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:skybox\" class=\"asset-tag\">skybox</a><a href=\"https://kenney.nl/assets/tag:sky\" class=\"asset-tag\">sky</a><a href=\"https://kenney.nl/assets/tag:clouds\" class=\"asset-tag\">clouds</a><a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag\">space</a><a href=\"https://kenney.nl/assets/tag:stars\" class=\"asset-tag\">stars</a>",
-    "Files": "5×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "July 15, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:skybox\" class=\"asset-tag no-select\">skybox</a><a href=\"https://kenney.nl/assets/tag:sky\" class=\"asset-tag no-select\">sky</a><a href=\"https://kenney.nl/assets/tag:clouds\" class=\"asset-tag no-select\">clouds</a><a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag no-select\">space</a><a href=\"https://kenney.nl/assets/tag:stars\" class=\"asset-tag no-select\">stars</a>"
   },
   "slug": "skyboxes",
   "images": [

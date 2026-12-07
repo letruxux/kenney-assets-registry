@@ -1,26 +1,29 @@
 {
   "title": "Impact Sounds",
   "meta": {
-    "Tags": [],
-    "Files": 130,
-    "License": "Creative Commons CC0"
+    "Released": "December 19, 2019",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2019",
-      "date": "2019-12-19T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2019-12-19T00:00:00.000Z",
-    "updatedAt": "2019-12-19T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:impact\" class=\"asset-tag\">impact</a><a href=\"https://kenney.nl/assets/tag:foley\" class=\"asset-tag\">foley</a>",
-    "Files": "130×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "December 19, 2019",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:impact\" class=\"asset-tag no-select\">impact</a><a href=\"https://kenney.nl/assets/tag:foley\" class=\"asset-tag no-select\">foley</a>"
   },
   "slug": "impact-sounds",
   "images": [

@@ -1,26 +1,29 @@
 {
   "title": "Smoke Particles",
   "meta": {
-    "Tags": [],
-    "Files": 70,
-    "License": "Creative Commons CC0"
+    "Released": "August 23, 2014",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-08-23T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-08-23T00:00:00.000Z",
-    "updatedAt": "2014-08-23T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:particle\" class=\"asset-tag\">particle</a><a href=\"https://kenney.nl/assets/tag:smoke\" class=\"asset-tag\">smoke</a><a href=\"https://kenney.nl/assets/tag:explosion\" class=\"asset-tag\">explosion</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag\">vfx</a>",
-    "Files": "70×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "August 23, 2014",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:particle\" class=\"asset-tag no-select\">particle</a><a href=\"https://kenney.nl/assets/tag:smoke\" class=\"asset-tag no-select\">smoke</a><a href=\"https://kenney.nl/assets/tag:explosion\" class=\"asset-tag no-select\">explosion</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag no-select\">vfx</a>"
   },
   "slug": "smoke-particles",
   "images": [

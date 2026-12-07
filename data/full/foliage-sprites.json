@@ -1,26 +1,29 @@
 {
   "title": "Foliage Sprites",
   "meta": {
-    "Tags": [],
-    "Files": 50,
-    "License": "Creative Commons CC0"
+    "Released": "February 8, 2020",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2020",
-      "date": "2020-02-08T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2020-02-08T00:00:00.000Z",
-    "updatedAt": "2020-02-08T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:nature\" class=\"asset-tag\">nature</a><a href=\"https://kenney.nl/assets/tag:foliage\" class=\"asset-tag\">foliage</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag\">vfx</a><a href=\"https://kenney.nl/assets/tag:grass\" class=\"asset-tag\">grass</a>",
-    "Files": "50×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "February 8, 2020",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:nature\" class=\"asset-tag no-select\">nature</a><a href=\"https://kenney.nl/assets/tag:foliage\" class=\"asset-tag no-select\">foliage</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag no-select\">vfx</a><a href=\"https://kenney.nl/assets/tag:grass\" class=\"asset-tag no-select\">grass</a>"
   },
   "slug": "foliage-sprites",
   "images": [

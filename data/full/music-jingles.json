@@ -1,26 +1,29 @@
 {
   "title": "Music Jingles",
   "meta": {
-    "Tags": [],
-    "Files": 85,
-    "License": "Creative Commons CC0"
+    "Released": "March 17, 2014",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-03-17T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-03-17T00:00:00.000Z",
-    "updatedAt": "2014-03-17T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:music\" class=\"asset-tag\">music</a><a href=\"https://kenney.nl/assets/tag:jingle\" class=\"asset-tag\">jingle</a>",
-    "Files": "85×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "March 17, 2014",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:music\" class=\"asset-tag no-select\">music</a><a href=\"https://kenney.nl/assets/tag:jingle\" class=\"asset-tag no-select\">jingle</a>"
   },
   "slug": "music-jingles",
   "images": [

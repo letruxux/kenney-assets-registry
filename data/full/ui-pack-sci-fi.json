@@ -1,31 +1,36 @@
 {
   "title": "UI Pack - Sci-Fi",
   "meta": {
-    "Tags": [],
-    "Files": 130,
-    "License": "Creative Commons CC0"
+    "Released": "June 13, 2014",
+    "Last update 2.0": "August 20, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-06-13T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.0",
-      "description": "Completely remade",
-      "date": "2024-08-20T00:00:00.000Z"
+      "description": "2.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-06-13T00:00:00.000Z",
-    "updatedAt": "2024-08-20T00:00:00.000Z",
-    "version": "2.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag\">button</a><a href=\"https://kenney.nl/assets/tag:panel\" class=\"asset-tag\">panel</a><a href=\"https://kenney.nl/assets/tag:slider\" class=\"asset-tag\">slider</a><a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag\">space</a><a href=\"https://kenney.nl/assets/tag:sci-fi\" class=\"asset-tag\">sci-fi</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag\">interface</a>",
-    "Files": "130×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "June 13, 2014",
+    "Last update 2.0": "August 20, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag no-select\">button</a><a href=\"https://kenney.nl/assets/tag:panel\" class=\"asset-tag no-select\">panel</a><a href=\"https://kenney.nl/assets/tag:slider\" class=\"asset-tag no-select\">slider</a><a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag no-select\">space</a><a href=\"https://kenney.nl/assets/tag:sci-fi\" class=\"asset-tag no-select\">sci-fi</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "ui-pack-sci-fi",
   "images": [

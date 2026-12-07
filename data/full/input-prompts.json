@@ -1,78 +1,36 @@
 {
   "title": "Input Prompts",
   "meta": {
-    "Tags": [],
-    "Tile size": "64 × 64",
-    "Files": 1500,
-    "License": "Creative Commons CC0"
+    "Released": "January 20, 2024",
+    "Last update 1.5a": "July 11, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2024",
-      "date": "2024-01-20T00:00:00.000Z"
-    },
-    {
-      "name": "1.1",
-      "description": "Added consoles, improved icons",
-      "date": "2024-03-04T00:00:00.000Z"
-    },
-    {
-      "name": "1.1a",
-      "description": "Fixed mouse scroll icons",
-      "date": "2024-03-19T00:00:00.000Z"
-    },
-    {
-      "name": "1.1b",
-      "description": "Updated PlayStation 'options' button",
-      "date": "2024-06-26T00:00:00.000Z"
-    },
-    {
-      "name": "1.2a",
-      "description": "Fixed Nintendo Switch 2 issues",
-      "date": "2025-04-02T00:00:00.000Z"
-    },
-    {
-      "name": "1.2",
-      "description": "Added Nintendo Switch 2",
-      "date": "2025-04-02T00:00:00.000Z"
-    },
-    {
-      "name": "1.3",
-      "description": "Added Gamecube and touch",
-      "date": "2025-04-03T00:00:00.000Z"
-    },
-    {
-      "name": "1.4",
-      "description": "Added spritesheets and fonts",
-      "date": "2025-04-07T00:00:00.000Z"
-    },
-    {
-      "name": "1.4a",
-      "description": "Fixed font issues",
-      "date": "2025-11-22T00:00:00.000Z"
-    },
-    {
-      "name": "1.5",
-      "description": "Steam Controller, Frame, Valve Index & Meta Quest",
-      "date": "2026-05-04T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.5a",
-      "description": "Fixed fonts, improved vectors",
-      "date": "2026-07-11T00:00:00.000Z"
+      "description": "1.5a",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2024-01-20T00:00:00.000Z",
-    "updatedAt": "2026-07-11T00:00:00.000Z",
-    "version": "1.5a"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:input\" class=\"asset-tag\">input</a><a href=\"https://kenney.nl/assets/tag:prompt\" class=\"asset-tag\">prompt</a><a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag\">button</a><a href=\"https://kenney.nl/assets/tag:gamepad\" class=\"asset-tag\">gamepad</a><a href=\"https://kenney.nl/assets/tag:control\" class=\"asset-tag\">control</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag\">interface</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:64\">64 × 64</a>",
-    "Files": "1500×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "January 20, 2024",
+    "Last update 1.5a": "July 11, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:input\" class=\"asset-tag no-select\">input</a><a href=\"https://kenney.nl/assets/tag:prompt\" class=\"asset-tag no-select\">prompt</a><a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag no-select\">button</a><a href=\"https://kenney.nl/assets/tag:gamepad\" class=\"asset-tag no-select\">gamepad</a><a href=\"https://kenney.nl/assets/tag:control\" class=\"asset-tag no-select\">control</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "input-prompts",
   "images": [

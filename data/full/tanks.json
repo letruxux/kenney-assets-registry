@@ -1,26 +1,29 @@
 {
   "title": "Tanks",
   "meta": {
-    "Tags": [],
-    "Files": 80,
-    "License": "Creative Commons CC0"
+    "Released": "January 30, 2017",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2017",
-      "date": "2017-01-30T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2017-01-30T00:00:00.000Z",
-    "updatedAt": "2017-01-30T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:tank\" class=\"asset-tag\">tank</a><a href=\"https://kenney.nl/assets/tag:side\" class=\"asset-tag\">side</a>",
-    "Files": "80×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "January 30, 2017",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:tank\" class=\"asset-tag no-select\">tank</a><a href=\"https://kenney.nl/assets/tag:side\" class=\"asset-tag no-select\">side</a>"
   },
   "slug": "tanks",
   "images": [

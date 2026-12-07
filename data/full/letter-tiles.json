@@ -1,26 +1,29 @@
 {
   "title": "Letter Tiles",
   "meta": {
-    "Tags": [],
-    "Files": 215,
-    "License": "Creative Commons CC0"
+    "Released": "January 21, 2015",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2015",
-      "date": "2015-01-21T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2015-01-21T00:00:00.000Z",
-    "updatedAt": "2015-01-21T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:puzzle\" class=\"asset-tag\">puzzle</a><a href=\"https://kenney.nl/assets/tag:letter\" class=\"asset-tag\">letter</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a>",
-    "Files": "215×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "January 21, 2015",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:puzzle\" class=\"asset-tag no-select\">puzzle</a><a href=\"https://kenney.nl/assets/tag:letter\" class=\"asset-tag no-select\">letter</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a>"
   },
   "slug": "letter-tiles",
   "images": [

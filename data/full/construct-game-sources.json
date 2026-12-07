@@ -1,26 +1,29 @@
 {
   "title": "Construct Game Sources",
   "meta": {
-    "Tags": [],
-    "Files": 6,
-    "License": "Creative Commons CC0"
+    "Released": "June 2, 2014",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2014",
-      "date": "2014-06-02T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2014-06-02T00:00:00.000Z",
-    "updatedAt": "2014-06-02T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:physics\" class=\"asset-tag\">physics</a><a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag\">space</a><a href=\"https://kenney.nl/assets/tag:cards\" class=\"asset-tag\">cards</a><a href=\"https://kenney.nl/assets/tag:source\" class=\"asset-tag\">source</a>",
-    "Files": "6×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "June 2, 2014",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:physics\" class=\"asset-tag no-select\">physics</a><a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag no-select\">space</a><a href=\"https://kenney.nl/assets/tag:cards\" class=\"asset-tag no-select\">cards</a><a href=\"https://kenney.nl/assets/tag:source\" class=\"asset-tag no-select\">source</a>"
   },
   "slug": "construct-game-sources",
   "images": [

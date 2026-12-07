@@ -1,45 +1,36 @@
 {
   "title": "City Kit (Roads)",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎨Variation(s)"
-    ],
-    "Files": 90,
-    "License": "Creative Commons CC0"
+    "Released": "October 15, 2021",
+    "Last update 2.2": "October 10, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2021",
-      "date": "2021-10-15T00:00:00.000Z"
-    },
-    {
-      "name": "2.0",
-      "description": "Optimization, fixes and expansion",
-      "date": "2025-03-13T00:00:00.000Z"
-    },
-    {
-      "name": "2.1",
-      "description": "Road signs and traffic lights",
-      "date": "2026-08-18T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "2.2",
-      "description": "Fixed small normals issue (dumpster)",
-      "date": "2026-10-10T00:00:00.000Z"
+      "description": "2.2",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2021-10-15T00:00:00.000Z",
-    "updatedAt": "2026-10-10T00:00:00.000Z",
-    "version": "2.2"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:road\" class=\"asset-tag\">road</a><a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag\">city</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag\">town</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "90×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "October 15, 2021",
+    "Last update 2.2": "October 10, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:road\" class=\"asset-tag no-select\">road</a><a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a>"
   },
   "slug": "city-kit-roads",
   "images": [

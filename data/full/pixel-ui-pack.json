@@ -1,26 +1,29 @@
 {
   "title": "Pixel UI Pack",
   "meta": {
-    "Tags": [],
-    "Files": 750,
-    "License": "Creative Commons CC0"
+    "Released": "March 26, 2015",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2015",
-      "date": "2015-03-26T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2015-03-26T00:00:00.000Z",
-    "updatedAt": "2015-03-26T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a><a href=\"https://kenney.nl/assets/tag:panel\" class=\"asset-tag\">panel</a><a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag\">button</a>",
-    "Files": "750×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "March 26, 2015",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:panel\" class=\"asset-tag no-select\">panel</a><a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag no-select\">button</a>"
   },
   "slug": "pixel-ui-pack",
   "images": [

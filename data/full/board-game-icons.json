@@ -1,31 +1,36 @@
 {
   "title": "Board Game Icons",
   "meta": {
-    "Tags": [],
-    "Files": 250,
-    "License": "Creative Commons CC0"
+    "Released": "January 10, 2022",
+    "Last update 1.1": "July 22, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-01-10T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.1",
-      "description": "Small fixes",
-      "date": "2024-07-22T00:00:00.000Z"
+      "description": "1.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-01-10T00:00:00.000Z",
-    "updatedAt": "2024-07-22T00:00:00.000Z",
-    "version": "1.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:board\" class=\"asset-tag\">board</a><a href=\"https://kenney.nl/assets/tag:icon\" class=\"asset-tag\">icon</a><a href=\"https://kenney.nl/assets/tag:card\" class=\"asset-tag\">card</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag\">interface</a>",
-    "Files": "250×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "January 10, 2022",
+    "Last update 1.1": "July 22, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:board\" class=\"asset-tag no-select\">board</a><a href=\"https://kenney.nl/assets/tag:icon\" class=\"asset-tag no-select\">icon</a><a href=\"https://kenney.nl/assets/tag:card\" class=\"asset-tag no-select\">card</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "board-game-icons",
   "images": [

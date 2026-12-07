@@ -1,31 +1,36 @@
 {
   "title": "Rune Pack",
   "meta": {
-    "Tags": [],
-    "Files": 640,
-    "License": "Creative Commons CC0"
+    "Released": "May 31, 2016",
+    "Last update 1.1": "December 9, 2023",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2016",
-      "date": "2016-05-31T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.1",
-      "description": "Fixed vector files",
-      "date": "2023-12-09T00:00:00.000Z"
+      "description": "1.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2016-05-31T00:00:00.000Z",
-    "updatedAt": "2023-12-09T00:00:00.000Z",
-    "version": "1.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:rune\" class=\"asset-tag\">rune</a><a href=\"https://kenney.nl/assets/tag:stone\" class=\"asset-tag\">stone</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag\">tile</a><a href=\"https://kenney.nl/assets/tag:puzzle\" class=\"asset-tag\">puzzle</a>",
-    "Files": "640×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "May 31, 2016",
+    "Last update 1.1": "December 9, 2023",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:rune\" class=\"asset-tag no-select\">rune</a><a href=\"https://kenney.nl/assets/tag:stone\" class=\"asset-tag no-select\">stone</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:puzzle\" class=\"asset-tag no-select\">puzzle</a>"
   },
   "slug": "rune-pack",
   "images": [

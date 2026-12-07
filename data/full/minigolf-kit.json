@@ -1,40 +1,36 @@
 {
   "title": "Minigolf Kit",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎨Variation(s)"
-    ],
-    "Files": 125,
-    "License": "Creative Commons CC0"
+    "Released": "December 4, 2022",
+    "Last update 3.1": "March 5, 2025",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2022",
-      "date": "2022-12-04T00:00:00.000Z"
-    },
-    {
-      "name": "3.0",
-      "description": "Color map, color variations",
-      "date": "2023-10-28T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "3.1",
-      "description": "Additional models",
-      "date": "2025-03-05T00:00:00.000Z"
+      "description": "3.1",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2022-12-04T00:00:00.000Z",
-    "updatedAt": "2025-03-05T00:00:00.000Z",
-    "version": "3.1"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:golf\" class=\"asset-tag\">golf</a><a href=\"https://kenney.nl/assets/tag:course\" class=\"asset-tag\">course</a><a href=\"https://kenney.nl/assets/tag:level\" class=\"asset-tag\">level</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "125×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "December 4, 2022",
+    "Last update 3.1": "March 5, 2025",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:golf\" class=\"asset-tag no-select\">golf</a><a href=\"https://kenney.nl/assets/tag:course\" class=\"asset-tag no-select\">course</a><a href=\"https://kenney.nl/assets/tag:level\" class=\"asset-tag no-select\">level</a>"
   },
   "slug": "minigolf-kit",
   "images": [

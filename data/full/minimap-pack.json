@@ -1,28 +1,29 @@
 {
   "title": "Minimap Pack",
   "meta": {
-    "Tags": [],
-    "Tile size": "8 × 8",
-    "Files": 150,
-    "License": "Creative Commons CC0"
+    "Released": "November 6, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2024",
-      "date": "2024-11-06T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2024-11-06T00:00:00.000Z",
-    "updatedAt": "2024-11-06T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:minimap\" class=\"asset-tag\">minimap</a><a href=\"https://kenney.nl/assets/tag:search action\" class=\"asset-tag\">search action</a><a href=\"https://kenney.nl/assets/tag:metroidvania\" class=\"asset-tag\">metroidvania</a><a href=\"https://kenney.nl/assets/tag:map\" class=\"asset-tag\">map</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a><a href=\"https://kenney.nl/assets/tag:ui\" class=\"asset-tag\">ui</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:8\">8 × 8</a>",
-    "Files": "150×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "November 6, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:minimap\" class=\"asset-tag no-select\">minimap</a><a href=\"https://kenney.nl/assets/tag:search action\" class=\"asset-tag no-select\">search action</a><a href=\"https://kenney.nl/assets/tag:metroidvania\" class=\"asset-tag no-select\">metroidvania</a><a href=\"https://kenney.nl/assets/tag:map\" class=\"asset-tag no-select\">map</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:ui\" class=\"asset-tag no-select\">ui</a>"
   },
   "slug": "minimap-pack",
   "images": [

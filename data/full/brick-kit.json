@@ -1,26 +1,29 @@
 {
   "title": "Brick Kit",
   "meta": {
-    "Tags": [],
-    "Files": 290,
-    "License": "Creative Commons CC0"
+    "Released": "May 29, 2024",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2024",
-      "date": "2024-05-29T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2024-05-29T00:00:00.000Z",
-    "updatedAt": "2024-05-29T00:00:00.000Z",
-    "version": "1.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:brick\" class=\"asset-tag\">brick</a><a href=\"https://kenney.nl/assets/tag:toy\" class=\"asset-tag\">toy</a><a href=\"https://kenney.nl/assets/tag:plastic\" class=\"asset-tag\">plastic</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag\">building</a>",
-    "Files": "290×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "May 29, 2024",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:brick\" class=\"asset-tag no-select\">brick</a><a href=\"https://kenney.nl/assets/tag:toy\" class=\"asset-tag no-select\">toy</a><a href=\"https://kenney.nl/assets/tag:plastic\" class=\"asset-tag no-select\">plastic</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a>"
   },
   "slug": "brick-kit",
   "images": [

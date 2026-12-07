@@ -1,33 +1,36 @@
 {
   "title": "Pixel Platformer",
   "meta": {
-    "Tags": [],
-    "Tile size": "18 × 18",
-    "Files": 200,
-    "License": "Creative Commons CC0"
+    "Released": "May 22, 2021",
+    "Last update 1.2": "October 7, 2023",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2021",
-      "date": "2021-05-22T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "1.2",
-      "description": "Color adjustments, backgrounds",
-      "date": "2023-10-07T00:00:00.000Z"
+      "description": "1.2",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2021-05-22T00:00:00.000Z",
-    "updatedAt": "2023-10-07T00:00:00.000Z",
-    "version": "1.2"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag\">platformer</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag\">pixel</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag\">oopi</a>",
-    "Tile size": "<a href=\"https://kenney.nl/assets/size:18\">18 × 18</a>",
-    "Files": "200×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "May 22, 2021",
+    "Last update 1.2": "October 7, 2023",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag no-select\">oopi</a>"
   },
   "slug": "pixel-platformer",
   "images": [

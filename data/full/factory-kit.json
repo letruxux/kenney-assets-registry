@@ -1,51 +1,36 @@
 {
   "title": "Factory Kit",
   "meta": {
-    "Tags": [],
-    "Features": [
-      "🎨Variation(s)",
-      "🎞️Animation"
-    ],
-    "Files": 140,
-    "License": "Creative Commons CC0"
+    "Released": "February 14, 2023",
+    "Last update 3.0": "May 1, 2026",
+    "Tags": []
   },
   "updates": [
     {
-      "name": "1.0",
-      "description": "Released in 2023",
-      "date": "2023-02-14T00:00:00.000Z"
-    },
-    {
-      "name": "2.0",
-      "description": "Color map, color variations",
-      "date": "2023-10-31T00:00:00.000Z"
-    },
-    {
-      "name": "2.1",
-      "description": "Minor smoothing fixes",
-      "date": "2024-01-07T00:00:00.000Z"
-    },
-    {
-      "name": "2.2",
-      "description": "More details, new models",
-      "date": "2026-04-16T00:00:00.000Z"
+      "name": "",
+      "description": "",
+      "date": null
     },
     {
       "name": "3.0",
-      "description": "Completely remade",
-      "date": "2026-05-01T00:00:00.000Z"
+      "description": "3.0",
+      "date": null
+    },
+    {
+      "name": "",
+      "description": "",
+      "date": null
     }
   ],
   "_extracted": {
-    "createdAt": "2023-02-14T00:00:00.000Z",
-    "updatedAt": "2026-05-01T00:00:00.000Z",
-    "version": "3.0"
+    "createdAt": null,
+    "updatedAt": null,
+    "version": ""
   },
   "_raw_meta": {
-    "Tags": "<a href=\"https://kenney.nl/assets/tag:conveyor\" class=\"asset-tag\">conveyor</a><a href=\"https://kenney.nl/assets/tag:belt\" class=\"asset-tag\">belt</a><a href=\"https://kenney.nl/assets/tag:industrial\" class=\"asset-tag\">industrial</a><a href=\"https://kenney.nl/assets/tag:warehouse\" class=\"asset-tag\">warehouse</a><a href=\"https://kenney.nl/assets/tag:factory\" class=\"asset-tag\">factory</a>",
-    "Features": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎨</span>Variation(s)</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"feature\"><span style=\"padding-right:0.25em\">🎞️</span>Animation</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-    "Files": "140×",
-    "License": "<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">Creative Commons CC0</a>"
+    "Released": "February 14, 2023",
+    "Last update 3.0": "May 1, 2026",
+    "Tags": "<a href=\"https://kenney.nl/assets/tag:conveyor\" class=\"asset-tag no-select\">conveyor</a><a href=\"https://kenney.nl/assets/tag:belt\" class=\"asset-tag no-select\">belt</a><a href=\"https://kenney.nl/assets/tag:industrial\" class=\"asset-tag no-select\">industrial</a><a href=\"https://kenney.nl/assets/tag:warehouse\" class=\"asset-tag no-select\">warehouse</a><a href=\"https://kenney.nl/assets/tag:factory\" class=\"asset-tag no-select\">factory</a>"
   },
   "slug": "factory-kit",
   "images": [
