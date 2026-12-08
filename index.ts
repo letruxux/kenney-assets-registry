@@ -64,18 +64,21 @@ async function fetchAssetPage(url: string) {
   const rawMeta: Record<string, string> = {};
   metaHtml.find("tr").each((i, el) => {
     const $el = $(el);
-    const key = $el.find("td:first").text();
+    const key = $el
+      .find("td:first")
+      .contents()
+      .filter((_, node) => node.type === "text")
+      .text()
+      .trim();
     switch (key) {
       case "Tags":
         meta[key] = $el
-          .find("a.tag")
+          .find("a.asset-tag")
           .map((i, el) => $(el).text())
           .get();
         break;
 
       case "Category":
-        meta["Category"] = $el.find("a[href*='category:']").text();
-        meta["Series"] = $el.find("a[href*='series:']").text();
         break;
 
       case "Features":
@@ -91,43 +94,37 @@ async function fetchAssetPage(url: string) {
         break;
 
       default:
+        if (key.startsWith("Last update")) {
+          console.log(key, $el.find("td:first").text());
+          meta["Version"] = $el.find("td:first").text().replace("Last update", "").trim();
+        }
         meta[key] = $el.find("td:last").text();
         break;
     }
     rawMeta[key] = $el.find("td:last").html() ?? "";
   });
+  meta["Category"] = main.find("a[href*='category:']").text();
+  meta["Series"] = main.find("a[href*='series:']").text();
+  for (const metaEl of main.find(".metadata")) {
+    const text = $(metaEl).text();
+    if (text.toLowerCase().includes("license")) meta["License"] = text;
+    if (text.toLowerCase().endsWith(" assets"))
+      meta["Files"] = parseInt(text.toLowerCase().replace("assets", "").trim());
+    if (text.includes("×")) meta["Tile size"] = text;
+  }
 
   const images = main
     .find(".col-md-6.text-right img")
     .map((i, el) => $(el).attr("src"))
     .get();
 
-  const updatesHtml = main.find("table:last tbody");
-  const updates: {
-    name: string;
-    description: string;
-    date: Date | null;
-  }[] = [];
-
-  updatesHtml.find("tr").each((i, el) => {
-    const $el = $(el);
-    const dateStr = ($el.find("td").attr("title") ?? "").split("/").reverse().join("-");
-    updates.push({
-      name: $el.find("td span:first").text(),
-      description: $el.find("td span:last").text(),
-      date: dateStr ? new Date(dateStr) : null,
-    });
-  });
-
   const slug = new URL(url).pathname.split("/").pop();
-
-  updates.sort((a, b) => (a.date?.getTime() ?? 0) - (b.date?.getTime() ?? 0));
 
   const downloadUrl = null;
 
-  const createdAt = updates[0]?.date ?? null;
-  const updatedAt = updates[updates.length - 1]?.date ?? null;
-  const version = updates[updates.length - 1]?.name ?? null;
+  const createdAt = rawMeta.Released ? new Date(rawMeta.Released) : null;
+  const updatedAt = rawMeta["Last update"] ? new Date(rawMeta["Last update"]) : null;
+  const version = meta.Version || "1.0";
   const _extracted = {
     createdAt,
     updatedAt,
@@ -137,7 +134,7 @@ async function fetchAssetPage(url: string) {
   return {
     title,
     meta,
-    updates,
+    updates: [],
     _extracted,
     _raw_meta: rawMeta,
     slug,
@@ -172,4 +169,11 @@ async function main() {
   writeFileSync("data/all.json", JSON.stringify(allAssets, null, 2));
 }
 
-main();
+async function testOne() {
+  const url = "https://kenney.nl/assets/particle-pack";
+  const asset = await fetchAssetPage(url);
+  console.log(asset);
+}
+
+/* main(); */
+testOne();
