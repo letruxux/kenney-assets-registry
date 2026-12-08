@@ -103,8 +103,8 @@ async function fetchAssetPage(url: string) {
     }
     rawMeta[key] = $el.find("td:last").html() ?? "";
   });
-  meta["Category"] = main.find("a[href*='category:']").text();
-  meta["Series"] = main.find("a[href*='series:']").text();
+  meta["Category"] = main.find("a[href*='category:']").text() || null;
+  meta["Series"] = main.find("a[href*='series:']").text() || null;
   for (const metaEl of main.find(".metadata")) {
     const text = $(metaEl).text();
     if (text.toLowerCase().includes("license")) meta["License"] = text;
