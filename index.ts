@@ -169,11 +169,4 @@ async function main() {
   writeFileSync("data/all.json", JSON.stringify(allAssets, null, 2));
 }
 
-async function testOne() {
-  const url = "https://kenney.nl/assets/particle-pack";
-  const asset = await fetchAssetPage(url);
-  console.log(asset);
-}
-
-/* main(); */
-testOne();
+main();
