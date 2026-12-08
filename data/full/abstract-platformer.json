@@ -2,24 +2,22 @@
   "title": "Abstract Platformer",
   "meta": {
     "Released": "April 5, 2016",
-    "Tags": []
+    "Tags": [
+      "platformer",
+      "tile",
+      "character",
+      "enemy"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 370
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2016-04-05T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "April 5, 2016",

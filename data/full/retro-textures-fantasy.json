@@ -2,24 +2,20 @@
   "title": "Retro Textures Fantasy",
   "meta": {
     "Released": "January 15, 2026",
-    "Tags": []
+    "Tags": [
+      "retro",
+      "texture"
+    ],
+    "Category": "Textures",
+    "Series": "Retro",
+    "License": "CC0 License",
+    "Files": 115
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2026-01-15T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "January 15, 2026",

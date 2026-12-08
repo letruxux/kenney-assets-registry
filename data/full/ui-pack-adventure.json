@@ -2,24 +2,22 @@
   "title": "UI Pack - Adventure",
   "meta": {
     "Released": "August 14, 2024",
-    "Tags": []
+    "Tags": [
+      "button",
+      "panel",
+      "slider",
+      "interface"
+    ],
+    "Category": "2D",
+    "Series": "UI Pack",
+    "License": "CC0 License",
+    "Files": 130
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2024-08-14T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "August 14, 2024",

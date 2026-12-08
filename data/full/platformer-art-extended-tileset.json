@@ -2,24 +2,20 @@
   "title": "Platformer Art Extended Tileset",
   "meta": {
     "Released": "April 12, 2014",
-    "Tags": []
+    "Tags": [
+      "platformer",
+      "tile"
+    ],
+    "Category": "2D",
+    "Series": "Platformer Pack",
+    "License": "CC0 License",
+    "Files": 360
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2014-04-12T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "April 12, 2014",

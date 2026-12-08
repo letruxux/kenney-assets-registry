@@ -2,34 +2,27 @@
   "title": "City Kit (Suburban)",
   "meta": {
     "Released": "December 1, 2020",
-    "Last update 2.0": "April 24, 2025",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "April 24, 2025",
+    "Tags": [
+      "city",
+      "suburban",
+      "building"
+    ],
+    "Category": "3D",
+    "Series": "City",
+    "License": "CC0 License",
+    "Files": 40
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2020-12-01T00:00:00.000Z",
+    "updatedAt": "2025-04-24T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "December 1, 2020",
-    "Last update 2.0": "April 24, 2025",
+    "Last update": "April 24, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a><a href=\"https://kenney.nl/assets/tag:suburban\" class=\"asset-tag no-select\">suburban</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a>"
   },
   "slug": "city-kit-suburban",

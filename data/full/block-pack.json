@@ -2,24 +2,22 @@
   "title": "Block Pack",
   "meta": {
     "Released": "July 11, 2022",
-    "Tags": []
+    "Tags": [
+      "terrain",
+      "rpg",
+      "town",
+      "building"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 100
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2022-07-11T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "July 11, 2022",

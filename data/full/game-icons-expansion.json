@@ -2,24 +2,23 @@
   "title": "Game Icons (Expansion)",
   "meta": {
     "Released": "November 18, 2014",
-    "Tags": []
+    "Tags": [
+      "icon",
+      "prompt",
+      "gamepad",
+      "joystick",
+      "interface"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 60
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2014-11-18T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "November 18, 2014",

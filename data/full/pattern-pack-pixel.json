@@ -2,34 +2,30 @@
   "title": "Pattern Pack Pixel",
   "meta": {
     "Released": "November 18, 2022",
-    "Last update 1.1": "July 22, 2024",
-    "Tags": []
+    "Version": "1.1",
+    "Last update": "July 22, 2024",
+    "Tags": [
+      "pattern",
+      "texture",
+      "seamless",
+      "pixel",
+      "vfx"
+    ],
+    "Category": "Textures",
+    "Series": "Patterns",
+    "License": "CC0 License",
+    "Files": 60,
+    "Tile size": "16 × 16"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.1",
-      "description": "1.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2022-11-18T00:00:00.000Z",
+    "updatedAt": "2024-07-22T00:00:00.000Z",
+    "version": "1.1"
   },
   "_raw_meta": {
     "Released": "November 18, 2022",
-    "Last update 1.1": "July 22, 2024",
+    "Last update": "July 22, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:pattern\" class=\"asset-tag no-select\">pattern</a><a href=\"https://kenney.nl/assets/tag:texture\" class=\"asset-tag no-select\">texture</a><a href=\"https://kenney.nl/assets/tag:seamless\" class=\"asset-tag no-select\">seamless</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:vfx\" class=\"asset-tag no-select\">vfx</a>"
   },
   "slug": "pattern-pack-pixel",

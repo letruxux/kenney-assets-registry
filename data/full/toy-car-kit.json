@@ -2,34 +2,28 @@
   "title": "Toy Car Kit",
   "meta": {
     "Released": "September 24, 2024",
-    "Last update 1.2": "January 8, 2025",
-    "Tags": []
+    "Version": "1.2",
+    "Last update": "January 8, 2025",
+    "Tags": [
+      "car",
+      "vehicle",
+      "toy",
+      "track"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 100
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.2",
-      "description": "1.2",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2024-09-24T00:00:00.000Z",
+    "updatedAt": "2025-01-08T00:00:00.000Z",
+    "version": "1.2"
   },
   "_raw_meta": {
     "Released": "September 24, 2024",
-    "Last update 1.2": "January 8, 2025",
+    "Last update": "January 8, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:car\" class=\"asset-tag no-select\">car</a><a href=\"https://kenney.nl/assets/tag:vehicle\" class=\"asset-tag no-select\">vehicle</a><a href=\"https://kenney.nl/assets/tag:toy\" class=\"asset-tag no-select\">toy</a><a href=\"https://kenney.nl/assets/tag:track\" class=\"asset-tag no-select\">track</a>"
   },
   "slug": "toy-car-kit",

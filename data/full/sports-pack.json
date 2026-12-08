@@ -2,24 +2,22 @@
   "title": "Sports Pack",
   "meta": {
     "Released": "April 29, 2017",
-    "Tags": []
+    "Tags": [
+      "sports",
+      "top-down",
+      "tile",
+      "character"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 380
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2017-04-29T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "April 29, 2017",

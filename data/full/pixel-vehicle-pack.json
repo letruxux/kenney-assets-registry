@@ -2,24 +2,21 @@
   "title": "Pixel Vehicle Pack",
   "meta": {
     "Released": "May 19, 2019",
-    "Tags": []
+    "Tags": [
+      "car",
+      "vehicle",
+      "pixel"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 50
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2019-05-19T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "May 19, 2019",

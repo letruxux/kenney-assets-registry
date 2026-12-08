@@ -2,34 +2,28 @@
   "title": "Board Game Icons",
   "meta": {
     "Released": "January 10, 2022",
-    "Last update 1.1": "July 22, 2024",
-    "Tags": []
+    "Version": "1.1",
+    "Last update": "July 22, 2024",
+    "Tags": [
+      "board",
+      "icon",
+      "card",
+      "interface"
+    ],
+    "Category": "2D",
+    "Series": "Board Games",
+    "License": "CC0 License",
+    "Files": 250
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.1",
-      "description": "1.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2022-01-10T00:00:00.000Z",
+    "updatedAt": "2024-07-22T00:00:00.000Z",
+    "version": "1.1"
   },
   "_raw_meta": {
     "Released": "January 10, 2022",
-    "Last update 1.1": "July 22, 2024",
+    "Last update": "July 22, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:board\" class=\"asset-tag no-select\">board</a><a href=\"https://kenney.nl/assets/tag:icon\" class=\"asset-tag no-select\">icon</a><a href=\"https://kenney.nl/assets/tag:card\" class=\"asset-tag no-select\">card</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "board-game-icons",

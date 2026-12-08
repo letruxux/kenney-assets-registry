@@ -2,34 +2,28 @@
   "title": "Retro Urban Kit",
   "meta": {
     "Released": "March 20, 2021",
-    "Last update 2.0": "January 29, 2025",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "January 29, 2025",
+    "Tags": [
+      "retro",
+      "urban",
+      "building",
+      "city"
+    ],
+    "Category": "3D",
+    "Series": "Retro",
+    "License": "CC0 License",
+    "Files": 120
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2021-03-20T00:00:00.000Z",
+    "updatedAt": "2025-01-29T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "March 20, 2021",
-    "Last update 2.0": "January 29, 2025",
+    "Last update": "January 29, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:retro\" class=\"asset-tag no-select\">retro</a><a href=\"https://kenney.nl/assets/tag:urban\" class=\"asset-tag no-select\">urban</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a><a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a>"
   },
   "slug": "retro-urban-kit",

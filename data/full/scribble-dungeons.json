@@ -2,24 +2,22 @@
   "title": "Scribble Dungeons",
   "meta": {
     "Released": "February 16, 2022",
-    "Tags": []
+    "Tags": [
+      "rpg",
+      "dungeon",
+      "top-down"
+    ],
+    "Category": "2D",
+    "Series": "Scribble",
+    "License": "CC0 License",
+    "Files": 256,
+    "Tile size": "64 × 64"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2022-02-16T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "February 16, 2022",

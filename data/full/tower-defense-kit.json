@@ -2,34 +2,27 @@
   "title": "Tower Defense Kit",
   "meta": {
     "Released": "August 28, 2019",
-    "Last update 2.1": "September 16, 2024",
-    "Tags": []
+    "Version": "2.1",
+    "Last update": "September 16, 2024",
+    "Tags": [
+      "medieval",
+      "castle",
+      "defense"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 160
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.1",
-      "description": "2.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2019-08-28T00:00:00.000Z",
+    "updatedAt": "2024-09-16T00:00:00.000Z",
+    "version": "2.1"
   },
   "_raw_meta": {
     "Released": "August 28, 2019",
-    "Last update 2.1": "September 16, 2024",
+    "Last update": "September 16, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag no-select\">medieval</a><a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag no-select\">castle</a><a href=\"https://kenney.nl/assets/tag:defense\" class=\"asset-tag no-select\">defense</a>"
   },
   "slug": "tower-defense-kit",

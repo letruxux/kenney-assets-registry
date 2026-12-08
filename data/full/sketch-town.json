@@ -2,24 +2,21 @@
   "title": "Sketch Town",
   "meta": {
     "Released": "May 12, 2021",
-    "Tags": []
+    "Tags": [
+      "town",
+      "rpg",
+      "isometric"
+    ],
+    "Category": "2D",
+    "Series": "Sketch",
+    "License": "CC0 License",
+    "Files": 340
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2021-05-12T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "May 12, 2021",

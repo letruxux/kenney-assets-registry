@@ -2,34 +2,27 @@
   "title": "Platformer Kit",
   "meta": {
     "Released": "December 5, 2022",
-    "Last update 4.1": "April 2, 2026",
-    "Tags": []
+    "Version": "4.1",
+    "Last update": "April 2, 2026",
+    "Tags": [
+      "platformer",
+      "level",
+      "oopi"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 150
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "4.1",
-      "description": "4.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2022-12-05T00:00:00.000Z",
+    "updatedAt": "2026-04-02T00:00:00.000Z",
+    "version": "4.1"
   },
   "_raw_meta": {
     "Released": "December 5, 2022",
-    "Last update 4.1": "April 2, 2026",
+    "Last update": "April 2, 2026",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:level\" class=\"asset-tag no-select\">level</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag no-select\">oopi</a>"
   },
   "slug": "platformer-kit",

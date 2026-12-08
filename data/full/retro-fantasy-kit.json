@@ -2,34 +2,29 @@
   "title": "Retro Fantasy Kit",
   "meta": {
     "Released": "July 1, 2021",
-    "Last update 2.0": "February 19, 2025",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "February 19, 2025",
+    "Tags": [
+      "retro",
+      "medieval",
+      "castle",
+      "building",
+      "town"
+    ],
+    "Category": "3D",
+    "Series": "Retro",
+    "License": "CC0 License",
+    "Files": 100
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2021-07-01T00:00:00.000Z",
+    "updatedAt": "2025-02-19T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "July 1, 2021",
-    "Last update 2.0": "February 19, 2025",
+    "Last update": "February 19, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:retro\" class=\"asset-tag no-select\">retro</a><a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag no-select\">medieval</a><a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag no-select\">castle</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a>"
   },
   "slug": "retro-fantasy-kit",

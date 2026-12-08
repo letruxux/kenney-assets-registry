@@ -2,24 +2,21 @@
   "title": "Pixel Platformer Blocks",
   "meta": {
     "Released": "November 28, 2021",
-    "Tags": []
+    "Tags": [
+      "blocks",
+      "pixel"
+    ],
+    "Category": "2D",
+    "Series": "Pixel Platformer",
+    "License": "CC0 License",
+    "Files": 80,
+    "Tile size": "18 × 18"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2021-11-28T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "November 28, 2021",

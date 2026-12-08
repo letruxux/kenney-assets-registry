@@ -2,24 +2,23 @@
   "title": "UI Pack - Pixel Adventure",
   "meta": {
     "Released": "September 4, 2024",
-    "Tags": []
+    "Tags": [
+      "button",
+      "panel",
+      "slider",
+      "interface",
+      "pixel"
+    ],
+    "Category": "2D",
+    "Series": "UI Pack",
+    "License": "CC0 License",
+    "Files": 500
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2024-09-04T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "September 4, 2024",

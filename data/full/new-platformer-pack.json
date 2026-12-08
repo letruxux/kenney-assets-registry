@@ -2,34 +2,28 @@
   "title": "New Platformer Pack",
   "meta": {
     "Released": "May 6, 2025",
-    "Last update 1.1": "December 3, 2025",
-    "Tags": []
+    "Version": "1.1",
+    "Last update": "December 3, 2025",
+    "Tags": [
+      "platformer",
+      "tile",
+      "character",
+      "oopi"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 440
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.1",
-      "description": "1.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2025-05-06T00:00:00.000Z",
+    "updatedAt": "2025-12-03T00:00:00.000Z",
+    "version": "1.1"
   },
   "_raw_meta": {
     "Released": "May 6, 2025",
-    "Last update 1.1": "December 3, 2025",
+    "Last update": "December 3, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag no-select\">oopi</a>"
   },
   "slug": "new-platformer-pack",

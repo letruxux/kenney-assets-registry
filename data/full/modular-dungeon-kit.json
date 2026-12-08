@@ -2,34 +2,27 @@
   "title": "Modular Dungeon Kit",
   "meta": {
     "Released": "August 19, 2025",
-    "Last update 2.1": "February 24, 2026",
-    "Tags": []
+    "Version": "2.1",
+    "Last update": "February 24, 2026",
+    "Tags": [
+      "dungeon",
+      "modular",
+      "tiles"
+    ],
+    "Category": "3D",
+    "Series": "Modular",
+    "License": "CC0 License",
+    "Files": 40
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.1",
-      "description": "2.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2025-08-19T00:00:00.000Z",
+    "updatedAt": "2026-02-24T00:00:00.000Z",
+    "version": "2.1"
   },
   "_raw_meta": {
     "Released": "August 19, 2025",
-    "Last update 2.1": "February 24, 2026",
+    "Last update": "February 24, 2026",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:dungeon\" class=\"asset-tag no-select\">dungeon</a><a href=\"https://kenney.nl/assets/tag:modular\" class=\"asset-tag no-select\">modular</a><a href=\"https://kenney.nl/assets/tag:tiles\" class=\"asset-tag no-select\">tiles</a>"
   },
   "slug": "modular-dungeon-kit",

@@ -2,24 +2,22 @@
   "title": "Smoke Particles",
   "meta": {
     "Released": "August 23, 2014",
-    "Tags": []
+    "Tags": [
+      "particle",
+      "smoke",
+      "explosion",
+      "vfx"
+    ],
+    "Category": "2D",
+    "Series": "VFX",
+    "License": "CC0 License",
+    "Files": 70
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2014-08-23T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "August 23, 2014",

@@ -2,24 +2,21 @@
   "title": "Platformer Art Requests",
   "meta": {
     "Released": "January 2, 2014",
-    "Tags": []
+    "Tags": [
+      "platformer",
+      "tile",
+      "weapon"
+    ],
+    "Category": "2D",
+    "Series": "Platformer Pack",
+    "License": "CC0 License",
+    "Files": 100
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2014-01-02T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "January 2, 2014",

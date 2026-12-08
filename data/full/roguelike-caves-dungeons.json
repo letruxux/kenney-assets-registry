@@ -2,24 +2,25 @@
   "title": "Roguelike Caves & Dungeons",
   "meta": {
     "Released": "June 23, 2015",
-    "Tags": []
+    "Tags": [
+      "roguelike",
+      "rpg",
+      "tile",
+      "dungeon",
+      "cave",
+      "mine",
+      "pixel"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 520
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2015-06-23T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "June 23, 2015",

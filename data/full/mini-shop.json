@@ -2,34 +2,28 @@
   "title": "Mini Shop",
   "meta": {
     "Released": "October 25, 2024",
-    "Last update 2.1": "November 3, 2026",
-    "Tags": []
+    "Version": "2.1",
+    "Last update": "November 3, 2026",
+    "Tags": [
+      "shop",
+      "market",
+      "supermarket",
+      "store"
+    ],
+    "Category": "3D",
+    "Series": "Mini",
+    "License": "CC0 License",
+    "Files": 30
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.1",
-      "description": "2.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2024-10-25T00:00:00.000Z",
+    "updatedAt": "2026-11-03T00:00:00.000Z",
+    "version": "2.1"
   },
   "_raw_meta": {
     "Released": "October 25, 2024",
-    "Last update 2.1": "November 3, 2026",
+    "Last update": "November 3, 2026",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:shop\" class=\"asset-tag no-select\">shop</a><a href=\"https://kenney.nl/assets/tag:market\" class=\"asset-tag no-select\">market</a><a href=\"https://kenney.nl/assets/tag:supermarket\" class=\"asset-tag no-select\">supermarket</a><a href=\"https://kenney.nl/assets/tag:store\" class=\"asset-tag no-select\">store</a>"
   },
   "slug": "mini-shop",

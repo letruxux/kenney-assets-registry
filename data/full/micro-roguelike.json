@@ -2,24 +2,24 @@
   "title": "Micro Roguelike",
   "meta": {
     "Released": "November 1, 2021",
-    "Tags": []
+    "Tags": [
+      "roguelike",
+      "1-bit",
+      "tile",
+      "rpg",
+      "pixel"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 320,
+    "Tile size": "8 × 8"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2021-11-01T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "November 1, 2021",

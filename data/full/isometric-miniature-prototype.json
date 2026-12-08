@@ -2,24 +2,20 @@
   "title": "Isometric Miniature Prototype",
   "meta": {
     "Released": "February 15, 2019",
-    "Tags": []
+    "Tags": [
+      "isometric",
+      "prototype"
+    ],
+    "Category": "2D",
+    "Series": "Isometric Miniature",
+    "License": "CC0 License",
+    "Files": 60
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2019-02-15T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "February 15, 2019",

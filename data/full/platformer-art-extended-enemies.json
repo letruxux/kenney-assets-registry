@@ -2,24 +2,23 @@
   "title": "Platformer Art Extended Enemies",
   "meta": {
     "Released": "January 6, 2014",
-    "Tags": []
+    "Tags": [
+      "platformer",
+      "tile",
+      "character",
+      "enemy",
+      "oopi"
+    ],
+    "Category": "2D",
+    "Series": "Platformer Pack",
+    "License": "CC0 License",
+    "Files": 165
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2014-01-06T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "January 6, 2014",

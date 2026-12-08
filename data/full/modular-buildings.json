@@ -2,34 +2,29 @@
   "title": "Modular Buildings",
   "meta": {
     "Released": "June 3, 2016",
-    "Last update 2.1": "February 8, 2024",
-    "Tags": []
+    "Version": "2.1",
+    "Last update": "February 8, 2024",
+    "Tags": [
+      "city",
+      "building",
+      "town",
+      "house",
+      "modular"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 100
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.1",
-      "description": "2.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2016-06-03T00:00:00.000Z",
+    "updatedAt": "2024-02-08T00:00:00.000Z",
+    "version": "2.1"
   },
   "_raw_meta": {
     "Released": "June 3, 2016",
-    "Last update 2.1": "February 8, 2024",
+    "Last update": "February 8, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a><a href=\"https://kenney.nl/assets/tag:house\" class=\"asset-tag no-select\">house</a><a href=\"https://kenney.nl/assets/tag:modular\" class=\"asset-tag no-select\">modular</a>"
   },
   "slug": "modular-buildings",

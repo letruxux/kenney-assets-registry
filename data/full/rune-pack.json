@@ -2,34 +2,28 @@
   "title": "Rune Pack",
   "meta": {
     "Released": "May 31, 2016",
-    "Last update 1.1": "December 9, 2023",
-    "Tags": []
+    "Version": "1.1",
+    "Last update": "December 9, 2023",
+    "Tags": [
+      "rune",
+      "stone",
+      "tile",
+      "puzzle"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 640
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.1",
-      "description": "1.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2016-05-31T00:00:00.000Z",
+    "updatedAt": "2023-12-09T00:00:00.000Z",
+    "version": "1.1"
   },
   "_raw_meta": {
     "Released": "May 31, 2016",
-    "Last update 1.1": "December 9, 2023",
+    "Last update": "December 9, 2023",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:rune\" class=\"asset-tag no-select\">rune</a><a href=\"https://kenney.nl/assets/tag:stone\" class=\"asset-tag no-select\">stone</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a><a href=\"https://kenney.nl/assets/tag:puzzle\" class=\"asset-tag no-select\">puzzle</a>"
   },
   "slug": "rune-pack",

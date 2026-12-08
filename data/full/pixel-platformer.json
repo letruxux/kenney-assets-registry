@@ -2,34 +2,28 @@
   "title": "Pixel Platformer",
   "meta": {
     "Released": "May 22, 2021",
-    "Last update 1.2": "October 7, 2023",
-    "Tags": []
+    "Version": "1.2",
+    "Last update": "October 7, 2023",
+    "Tags": [
+      "platformer",
+      "pixel",
+      "oopi"
+    ],
+    "Category": "2D",
+    "Series": "Pixel Platformer",
+    "License": "CC0 License",
+    "Files": 200,
+    "Tile size": "18 × 18"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.2",
-      "description": "1.2",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2021-05-22T00:00:00.000Z",
+    "updatedAt": "2023-10-07T00:00:00.000Z",
+    "version": "1.2"
   },
   "_raw_meta": {
     "Released": "May 22, 2021",
-    "Last update 1.2": "October 7, 2023",
+    "Last update": "October 7, 2023",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:platformer\" class=\"asset-tag no-select\">platformer</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a><a href=\"https://kenney.nl/assets/tag:oopi\" class=\"asset-tag no-select\">oopi</a>"
   },
   "slug": "pixel-platformer",

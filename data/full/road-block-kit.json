@@ -2,34 +2,26 @@
   "title": "Road Block Kit",
   "meta": {
     "Released": "September 25, 2015",
-    "Last update 2.0": "December 7, 2026",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "December 7, 2026",
+    "Tags": [
+      "road",
+      "tile"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 310
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2015-09-25T00:00:00.000Z",
+    "updatedAt": "2026-12-07T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "September 25, 2015",
-    "Last update 2.0": "December 7, 2026",
+    "Last update": "December 7, 2026",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:road\" class=\"asset-tag no-select\">road</a><a href=\"https://kenney.nl/assets/tag:tile\" class=\"asset-tag no-select\">tile</a>"
   },
   "slug": "road-block-kit",

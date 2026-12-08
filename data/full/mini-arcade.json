@@ -2,34 +2,28 @@
   "title": "Mini Arcade",
   "meta": {
     "Released": "July 3, 2024",
-    "Last update 1.2": "July 22, 2024",
-    "Tags": []
+    "Version": "1.2",
+    "Last update": "July 22, 2024",
+    "Tags": [
+      "arcade",
+      "game",
+      "machine",
+      "play"
+    ],
+    "Category": "3D",
+    "Series": "Mini",
+    "License": "CC0 License",
+    "Files": 20
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.2",
-      "description": "1.2",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2024-07-03T00:00:00.000Z",
+    "updatedAt": "2024-07-22T00:00:00.000Z",
+    "version": "1.2"
   },
   "_raw_meta": {
     "Released": "July 3, 2024",
-    "Last update 1.2": "July 22, 2024",
+    "Last update": "July 22, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:arcade\" class=\"asset-tag no-select\">arcade</a><a href=\"https://kenney.nl/assets/tag:game\" class=\"asset-tag no-select\">game</a><a href=\"https://kenney.nl/assets/tag:machine\" class=\"asset-tag no-select\">machine</a><a href=\"https://kenney.nl/assets/tag:play\" class=\"asset-tag no-select\">play</a>"
   },
   "slug": "mini-arcade",

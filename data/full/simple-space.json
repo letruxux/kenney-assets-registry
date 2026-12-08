@@ -2,24 +2,21 @@
   "title": "Simple Space",
   "meta": {
     "Released": "March 3, 2021",
-    "Tags": []
+    "Tags": [
+      "space",
+      "sci-fi",
+      "map"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 48
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2021-03-03T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "March 3, 2021",

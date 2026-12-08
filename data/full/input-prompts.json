@@ -2,34 +2,31 @@
   "title": "Input Prompts",
   "meta": {
     "Released": "January 20, 2024",
-    "Last update 1.5a": "July 11, 2026",
-    "Tags": []
+    "Version": "1.5a",
+    "Last update": "July 11, 2026",
+    "Tags": [
+      "input",
+      "prompt",
+      "button",
+      "gamepad",
+      "control",
+      "interface"
+    ],
+    "Category": "2D",
+    "Series": "Input Prompts",
+    "License": "CC0 License",
+    "Files": 1,
+    "Tile size": "64 × 64"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.5a",
-      "description": "1.5a",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2024-01-20T00:00:00.000Z",
+    "updatedAt": "2026-07-11T00:00:00.000Z",
+    "version": "1.5a"
   },
   "_raw_meta": {
     "Released": "January 20, 2024",
-    "Last update 1.5a": "July 11, 2026",
+    "Last update": "July 11, 2026",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:input\" class=\"asset-tag no-select\">input</a><a href=\"https://kenney.nl/assets/tag:prompt\" class=\"asset-tag no-select\">prompt</a><a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag no-select\">button</a><a href=\"https://kenney.nl/assets/tag:gamepad\" class=\"asset-tag no-select\">gamepad</a><a href=\"https://kenney.nl/assets/tag:control\" class=\"asset-tag no-select\">control</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "input-prompts",

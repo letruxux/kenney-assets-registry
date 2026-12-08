@@ -2,34 +2,27 @@
   "title": "Fish Pack",
   "meta": {
     "Released": "November 28, 2017",
-    "Last update 2.0": "May 14, 2025",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "May 14, 2025",
+    "Tags": [
+      "fish",
+      "underwater",
+      "animal"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 120
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2017-11-28T00:00:00.000Z",
+    "updatedAt": "2025-05-14T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "November 28, 2017",
-    "Last update 2.0": "May 14, 2025",
+    "Last update": "May 14, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:fish\" class=\"asset-tag no-select\">fish</a><a href=\"https://kenney.nl/assets/tag:underwater\" class=\"asset-tag no-select\">underwater</a><a href=\"https://kenney.nl/assets/tag:animal\" class=\"asset-tag no-select\">animal</a>"
   },
   "slug": "fish-pack",

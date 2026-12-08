@@ -2,24 +2,24 @@
   "title": "Tiny Factory",
   "meta": {
     "Released": "September 8, 2026",
-    "Tags": []
+    "Tags": [
+      "map",
+      "pixel",
+      "factory",
+      "conveyor",
+      "warehouse"
+    ],
+    "Category": "2D",
+    "Series": "Tiny",
+    "License": "CC0 License",
+    "Files": 130,
+    "Tile size": "16 × 16"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2026-09-08T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "September 8, 2026",

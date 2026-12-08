@@ -2,24 +2,22 @@
   "title": "Tappy Plane",
   "meta": {
     "Released": "February 14, 2014",
-    "Tags": []
+    "Tags": [
+      "landscape",
+      "plane",
+      "flight",
+      "side"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 75
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2014-02-14T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "February 14, 2014",

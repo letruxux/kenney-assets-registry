@@ -2,24 +2,21 @@
   "title": "Domino Pack",
   "meta": {
     "Released": "August 2, 2026",
-    "Tags": []
+    "Tags": [
+      "domino",
+      "boardgame",
+      "tile"
+    ],
+    "Category": "2D",
+    "Series": "Board Games",
+    "License": "CC0 License",
+    "Files": 30
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2026-08-02T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "August 2, 2026",

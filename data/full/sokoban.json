@@ -2,24 +2,22 @@
   "title": "Sokoban",
   "meta": {
     "Released": "February 24, 2017",
-    "Tags": []
+    "Tags": [
+      "tile",
+      "puzzle",
+      "top-down",
+      "character"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 100
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2017-02-24T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "February 24, 2017",

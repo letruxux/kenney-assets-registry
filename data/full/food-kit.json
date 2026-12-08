@@ -2,34 +2,27 @@
   "title": "Food Kit",
   "meta": {
     "Released": "June 2, 2022",
-    "Last update 2.0": "June 26, 2024",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "June 26, 2024",
+    "Tags": [
+      "food",
+      "kitchen",
+      "eat"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 200
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2022-06-02T00:00:00.000Z",
+    "updatedAt": "2024-06-26T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "June 2, 2022",
-    "Last update 2.0": "June 26, 2024",
+    "Last update": "June 26, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:food\" class=\"asset-tag no-select\">food</a><a href=\"https://kenney.nl/assets/tag:kitchen\" class=\"asset-tag no-select\">kitchen</a><a href=\"https://kenney.nl/assets/tag:eat\" class=\"asset-tag no-select\">eat</a>"
   },
   "slug": "food-kit",

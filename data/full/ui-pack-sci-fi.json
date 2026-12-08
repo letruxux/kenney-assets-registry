@@ -2,34 +2,30 @@
   "title": "UI Pack - Sci-Fi",
   "meta": {
     "Released": "June 13, 2014",
-    "Last update 2.0": "August 20, 2024",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "August 20, 2024",
+    "Tags": [
+      "button",
+      "panel",
+      "slider",
+      "space",
+      "sci-fi",
+      "interface"
+    ],
+    "Category": "2D",
+    "Series": "UI Pack",
+    "License": "CC0 License",
+    "Files": 130
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2014-06-13T00:00:00.000Z",
+    "updatedAt": "2024-08-20T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "June 13, 2014",
-    "Last update 2.0": "August 20, 2024",
+    "Last update": "August 20, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:button\" class=\"asset-tag no-select\">button</a><a href=\"https://kenney.nl/assets/tag:panel\" class=\"asset-tag no-select\">panel</a><a href=\"https://kenney.nl/assets/tag:slider\" class=\"asset-tag no-select\">slider</a><a href=\"https://kenney.nl/assets/tag:space\" class=\"asset-tag no-select\">space</a><a href=\"https://kenney.nl/assets/tag:sci-fi\" class=\"asset-tag no-select\">sci-fi</a><a href=\"https://kenney.nl/assets/tag:interface\" class=\"asset-tag no-select\">interface</a>"
   },
   "slug": "ui-pack-sci-fi",

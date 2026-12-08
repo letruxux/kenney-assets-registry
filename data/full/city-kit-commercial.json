@@ -2,34 +2,27 @@
   "title": "City Kit (Commercial)",
   "meta": {
     "Released": "October 13, 2021",
-    "Last update 2.1": "July 21, 2025",
-    "Tags": []
+    "Version": "2.1",
+    "Last update": "July 21, 2025",
+    "Tags": [
+      "city",
+      "skyscraper",
+      "building"
+    ],
+    "Category": "3D",
+    "Series": "City",
+    "License": "CC0 License",
+    "Files": 50
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.1",
-      "description": "2.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2021-10-13T00:00:00.000Z",
+    "updatedAt": "2025-07-21T00:00:00.000Z",
+    "version": "2.1"
   },
   "_raw_meta": {
     "Released": "October 13, 2021",
-    "Last update 2.1": "July 21, 2025",
+    "Last update": "July 21, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:city\" class=\"asset-tag no-select\">city</a><a href=\"https://kenney.nl/assets/tag:skyscraper\" class=\"asset-tag no-select\">skyscraper</a><a href=\"https://kenney.nl/assets/tag:building\" class=\"asset-tag no-select\">building</a>"
   },
   "slug": "city-kit-commercial",

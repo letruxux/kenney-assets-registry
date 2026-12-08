@@ -2,34 +2,26 @@
   "title": "Marble Kit",
   "meta": {
     "Released": "August 8, 2022",
-    "Last update 2.0": "May 22, 2024",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "May 22, 2024",
+    "Tags": [
+      "track",
+      "marble"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 160
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2022-08-08T00:00:00.000Z",
+    "updatedAt": "2024-05-22T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "August 8, 2022",
-    "Last update 2.0": "May 22, 2024",
+    "Last update": "May 22, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:track\" class=\"asset-tag no-select\">track</a><a href=\"https://kenney.nl/assets/tag:marble\" class=\"asset-tag no-select\">marble</a>"
   },
   "slug": "marble-kit",

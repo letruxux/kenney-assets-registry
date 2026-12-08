@@ -2,34 +2,27 @@
   "title": "Blaster Kit",
   "meta": {
     "Released": "May 30, 2022",
-    "Last update 2.1": "July 31, 2025",
-    "Tags": []
+    "Version": "2.1",
+    "Last update": "July 31, 2025",
+    "Tags": [
+      "blaster",
+      "weapon",
+      "target"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 40
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.1",
-      "description": "2.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2022-05-30T00:00:00.000Z",
+    "updatedAt": "2025-07-31T00:00:00.000Z",
+    "version": "2.1"
   },
   "_raw_meta": {
     "Released": "May 30, 2022",
-    "Last update 2.1": "July 31, 2025",
+    "Last update": "July 31, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:blaster\" class=\"asset-tag no-select\">blaster</a><a href=\"https://kenney.nl/assets/tag:weapon\" class=\"asset-tag no-select\">weapon</a><a href=\"https://kenney.nl/assets/tag:target\" class=\"asset-tag no-select\">target</a>"
   },
   "slug": "blaster-kit",

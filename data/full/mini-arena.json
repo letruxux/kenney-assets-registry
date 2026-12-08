@@ -2,34 +2,27 @@
   "title": "Mini Arena",
   "meta": {
     "Released": "January 16, 2024",
-    "Last update 1.1": "February 29, 2024",
-    "Tags": []
+    "Version": "1.1",
+    "Last update": "February 29, 2024",
+    "Tags": [
+      "arena",
+      "battle",
+      "roman"
+    ],
+    "Category": "3D",
+    "Series": "Mini",
+    "License": "CC0 License",
+    "Files": 20
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.1",
-      "description": "1.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2024-01-16T00:00:00.000Z",
+    "updatedAt": "2024-02-29T00:00:00.000Z",
+    "version": "1.1"
   },
   "_raw_meta": {
     "Released": "January 16, 2024",
-    "Last update 1.1": "February 29, 2024",
+    "Last update": "February 29, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:arena\" class=\"asset-tag no-select\">arena</a><a href=\"https://kenney.nl/assets/tag:battle\" class=\"asset-tag no-select\">battle</a><a href=\"https://kenney.nl/assets/tag:roman\" class=\"asset-tag no-select\">roman</a>"
   },
   "slug": "mini-arena",

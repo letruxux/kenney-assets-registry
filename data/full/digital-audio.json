@@ -2,24 +2,20 @@
   "title": "Digital Audio",
   "meta": {
     "Released": "October 9, 2012",
-    "Tags": []
+    "Tags": [
+      "space",
+      "laser"
+    ],
+    "Category": "Audio",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 60
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2012-10-09T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "October 9, 2012",

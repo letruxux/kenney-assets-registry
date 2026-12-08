@@ -2,24 +2,23 @@
   "title": "Furniture Kit",
   "meta": {
     "Released": "October 20, 2018",
-    "Tags": []
+    "Tags": [
+      "furniture",
+      "interior",
+      "table",
+      "chair",
+      "bed"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 140
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2018-10-20T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "October 20, 2018",

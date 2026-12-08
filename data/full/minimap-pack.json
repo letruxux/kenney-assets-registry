@@ -2,24 +2,25 @@
   "title": "Minimap Pack",
   "meta": {
     "Released": "November 6, 2024",
-    "Tags": []
+    "Tags": [
+      "minimap",
+      "search action",
+      "metroidvania",
+      "map",
+      "pixel",
+      "ui"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 150,
+    "Tile size": "8 × 8"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2024-11-06T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "November 6, 2024",

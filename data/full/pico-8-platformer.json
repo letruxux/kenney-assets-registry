@@ -2,24 +2,24 @@
   "title": "Pico-8 Platformer",
   "meta": {
     "Released": "August 7, 2024",
-    "Tags": []
+    "Tags": [
+      "platformer",
+      "tile",
+      "characters",
+      "enemy",
+      "pixel"
+    ],
+    "Category": "2D",
+    "Series": "Pico-8",
+    "License": "CC0 License",
+    "Files": 150,
+    "Tile size": "8 × 8"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2024-08-07T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "August 7, 2024",

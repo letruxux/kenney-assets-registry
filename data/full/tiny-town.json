@@ -2,34 +2,31 @@
   "title": "Tiny Town",
   "meta": {
     "Released": "January 11, 2023",
-    "Last update 1.1": "January 1, 2025",
-    "Tags": []
+    "Version": "1.1",
+    "Last update": "January 1, 2025",
+    "Tags": [
+      "rpg",
+      "roguelike",
+      "town",
+      "overworld",
+      "map",
+      "pixel"
+    ],
+    "Category": "2D",
+    "Series": "Tiny",
+    "License": "CC0 License",
+    "Files": 130,
+    "Tile size": "16 × 16"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.1",
-      "description": "1.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2023-01-11T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z",
+    "version": "1.1"
   },
   "_raw_meta": {
     "Released": "January 11, 2023",
-    "Last update 1.1": "January 1, 2025",
+    "Last update": "January 1, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:rpg\" class=\"asset-tag no-select\">rpg</a><a href=\"https://kenney.nl/assets/tag:roguelike\" class=\"asset-tag no-select\">roguelike</a><a href=\"https://kenney.nl/assets/tag:town\" class=\"asset-tag no-select\">town</a><a href=\"https://kenney.nl/assets/tag:overworld\" class=\"asset-tag no-select\">overworld</a><a href=\"https://kenney.nl/assets/tag:map\" class=\"asset-tag no-select\">map</a><a href=\"https://kenney.nl/assets/tag:pixel\" class=\"asset-tag no-select\">pixel</a>"
   },
   "slug": "tiny-town",

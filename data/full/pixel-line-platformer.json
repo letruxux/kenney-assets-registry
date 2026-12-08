@@ -2,24 +2,22 @@
   "title": "Pixel Line Platformer",
   "meta": {
     "Released": "August 15, 2021",
-    "Tags": []
+    "Tags": [
+      "platformer",
+      "godot",
+      "pixel"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 60,
+    "Tile size": "16 × 16"
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2021-08-15T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "August 15, 2021",

@@ -2,34 +2,29 @@
   "title": "Graveyard Kit",
   "meta": {
     "Released": "June 5, 2022",
-    "Last update 5.0": "October 17, 2025",
-    "Tags": []
+    "Version": "5.0",
+    "Last update": "October 17, 2025",
+    "Tags": [
+      "graveyard",
+      "halloween",
+      "horror",
+      "monster",
+      "spooky"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 90
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "5.0",
-      "description": "5.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2022-06-05T00:00:00.000Z",
+    "updatedAt": "2025-10-17T00:00:00.000Z",
+    "version": "5.0"
   },
   "_raw_meta": {
     "Released": "June 5, 2022",
-    "Last update 5.0": "October 17, 2025",
+    "Last update": "October 17, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:graveyard\" class=\"asset-tag no-select\">graveyard</a><a href=\"https://kenney.nl/assets/tag:halloween\" class=\"asset-tag no-select\">halloween</a><a href=\"https://kenney.nl/assets/tag:horror\" class=\"asset-tag no-select\">horror</a><a href=\"https://kenney.nl/assets/tag:monster\" class=\"asset-tag no-select\">monster</a><a href=\"https://kenney.nl/assets/tag:spooky\" class=\"asset-tag no-select\">spooky</a>"
   },
   "slug": "graveyard-kit",

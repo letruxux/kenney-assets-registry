@@ -2,24 +2,23 @@
   "title": "Construct Game Sources",
   "meta": {
     "Released": "June 2, 2014",
-    "Tags": []
+    "Tags": [
+      "platformer",
+      "physics",
+      "space",
+      "cards",
+      "source"
+    ],
+    "Category": "Other",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 6
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2014-06-02T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "June 2, 2014",

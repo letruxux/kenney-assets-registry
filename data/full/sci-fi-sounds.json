@@ -2,24 +2,21 @@
   "title": "Sci-fi Sounds",
   "meta": {
     "Released": "October 11, 2020",
-    "Tags": []
+    "Tags": [
+      "sci-fi",
+      "space",
+      "engine"
+    ],
+    "Category": "Audio",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 70
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2020-10-11T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "October 11, 2020",

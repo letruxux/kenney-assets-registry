@@ -2,24 +2,22 @@
   "title": "Mini Forest",
   "meta": {
     "Released": "July 14, 2026",
-    "Tags": []
+    "Tags": [
+      "forest",
+      "archer",
+      "tent",
+      "base"
+    ],
+    "Category": "3D",
+    "Series": "Mini",
+    "License": "CC0 License",
+    "Files": 20
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2026-07-14T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "July 14, 2026",

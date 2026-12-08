@@ -2,34 +2,30 @@
   "title": "Train Kit",
   "meta": {
     "Released": "July 31, 2024",
-    "Last update 1.1": "September 22, 2024",
-    "Tags": []
+    "Version": "1.1",
+    "Last update": "September 22, 2024",
+    "Tags": [
+      "train",
+      "tram",
+      "trolley",
+      "track",
+      "railroad",
+      "rail"
+    ],
+    "Category": "3D",
+    "Series": "Transport",
+    "License": "CC0 License",
+    "Files": 100
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "1.1",
-      "description": "1.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2024-07-31T00:00:00.000Z",
+    "updatedAt": "2024-09-22T00:00:00.000Z",
+    "version": "1.1"
   },
   "_raw_meta": {
     "Released": "July 31, 2024",
-    "Last update 1.1": "September 22, 2024",
+    "Last update": "September 22, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:train\" class=\"asset-tag no-select\">train</a><a href=\"https://kenney.nl/assets/tag:tram\" class=\"asset-tag no-select\">tram</a><a href=\"https://kenney.nl/assets/tag:trolley\" class=\"asset-tag no-select\">trolley</a><a href=\"https://kenney.nl/assets/tag:track\" class=\"asset-tag no-select\">track</a><a href=\"https://kenney.nl/assets/tag:railroad\" class=\"asset-tag no-select\">railroad</a><a href=\"https://kenney.nl/assets/tag:rail\" class=\"asset-tag no-select\">rail</a>"
   },
   "slug": "train-kit",

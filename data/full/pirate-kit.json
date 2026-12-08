@@ -2,34 +2,30 @@
   "title": "Pirate Kit",
   "meta": {
     "Released": "September 20, 2018",
-    "Last update 2.1": "February 17, 2026",
-    "Tags": []
+    "Version": "2.1",
+    "Last update": "February 17, 2026",
+    "Tags": [
+      "pirate",
+      "boat",
+      "ship",
+      "island",
+      "tropical",
+      "character"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 70
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.1",
-      "description": "2.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2018-09-20T00:00:00.000Z",
+    "updatedAt": "2026-02-17T00:00:00.000Z",
+    "version": "2.1"
   },
   "_raw_meta": {
     "Released": "September 20, 2018",
-    "Last update 2.1": "February 17, 2026",
+    "Last update": "February 17, 2026",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:pirate\" class=\"asset-tag no-select\">pirate</a><a href=\"https://kenney.nl/assets/tag:boat\" class=\"asset-tag no-select\">boat</a><a href=\"https://kenney.nl/assets/tag:ship\" class=\"asset-tag no-select\">ship</a><a href=\"https://kenney.nl/assets/tag:island\" class=\"asset-tag no-select\">island</a><a href=\"https://kenney.nl/assets/tag:tropical\" class=\"asset-tag no-select\">tropical</a><a href=\"https://kenney.nl/assets/tag:character\" class=\"asset-tag no-select\">character</a>"
   },
   "slug": "pirate-kit",

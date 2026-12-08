@@ -2,34 +2,26 @@
   "title": "Castle Kit",
   "meta": {
     "Released": "August 1, 2017",
-    "Last update 2.0": "March 27, 2024",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "March 27, 2024",
+    "Tags": [
+      "castle",
+      "medieval"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 75
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2017-08-01T00:00:00.000Z",
+    "updatedAt": "2024-03-27T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "August 1, 2017",
-    "Last update 2.0": "March 27, 2024",
+    "Last update": "March 27, 2024",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:castle\" class=\"asset-tag no-select\">castle</a><a href=\"https://kenney.nl/assets/tag:medieval\" class=\"asset-tag no-select\">medieval</a>"
   },
   "slug": "castle-kit",

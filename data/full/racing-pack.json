@@ -2,24 +2,23 @@
   "title": "Racing Pack",
   "meta": {
     "Released": "July 8, 2015",
-    "Tags": []
+    "Tags": [
+      "tile",
+      "top-down",
+      "vehicle",
+      "car",
+      "racing"
+    ],
+    "Category": "2D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 420
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2015-07-08T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "July 8, 2015",

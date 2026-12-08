@@ -2,24 +2,22 @@
   "title": "Nature Kit",
   "meta": {
     "Released": "April 29, 2020",
-    "Tags": []
+    "Tags": [
+      "nature",
+      "tree",
+      "rock",
+      "foliage"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 330
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2020-04-29T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "April 29, 2020",

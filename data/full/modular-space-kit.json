@@ -2,24 +2,23 @@
   "title": "Modular Space Kit",
   "meta": {
     "Released": "February 15, 2026",
-    "Tags": []
+    "Tags": [
+      "space",
+      "tiles",
+      "modular",
+      "sci-fi",
+      "station"
+    ],
+    "Category": "3D",
+    "Series": "Modular",
+    "License": "CC0 License",
+    "Files": 40
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2026-02-15T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "February 15, 2026",

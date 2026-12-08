@@ -2,34 +2,27 @@
   "title": "Minigolf Kit",
   "meta": {
     "Released": "December 4, 2022",
-    "Last update 3.1": "March 5, 2025",
-    "Tags": []
+    "Version": "3.1",
+    "Last update": "March 5, 2025",
+    "Tags": [
+      "golf",
+      "course",
+      "level"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 125
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "3.1",
-      "description": "3.1",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2022-12-04T00:00:00.000Z",
+    "updatedAt": "2025-03-05T00:00:00.000Z",
+    "version": "3.1"
   },
   "_raw_meta": {
     "Released": "December 4, 2022",
-    "Last update 3.1": "March 5, 2025",
+    "Last update": "March 5, 2025",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:golf\" class=\"asset-tag no-select\">golf</a><a href=\"https://kenney.nl/assets/tag:course\" class=\"asset-tag no-select\">course</a><a href=\"https://kenney.nl/assets/tag:level\" class=\"asset-tag no-select\">level</a>"
   },
   "slug": "minigolf-kit",

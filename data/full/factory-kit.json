@@ -2,34 +2,29 @@
   "title": "Factory Kit",
   "meta": {
     "Released": "February 14, 2023",
-    "Last update 3.0": "May 1, 2026",
-    "Tags": []
+    "Version": "3.0",
+    "Last update": "May 1, 2026",
+    "Tags": [
+      "conveyor",
+      "belt",
+      "industrial",
+      "warehouse",
+      "factory"
+    ],
+    "Category": "3D",
+    "Series": null,
+    "License": "CC0 License",
+    "Files": 140
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "3.0",
-      "description": "3.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2023-02-14T00:00:00.000Z",
+    "updatedAt": "2026-05-01T00:00:00.000Z",
+    "version": "3.0"
   },
   "_raw_meta": {
     "Released": "February 14, 2023",
-    "Last update 3.0": "May 1, 2026",
+    "Last update": "May 1, 2026",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:conveyor\" class=\"asset-tag no-select\">conveyor</a><a href=\"https://kenney.nl/assets/tag:belt\" class=\"asset-tag no-select\">belt</a><a href=\"https://kenney.nl/assets/tag:industrial\" class=\"asset-tag no-select\">industrial</a><a href=\"https://kenney.nl/assets/tag:warehouse\" class=\"asset-tag no-select\">warehouse</a><a href=\"https://kenney.nl/assets/tag:factory\" class=\"asset-tag no-select\">factory</a>"
   },
   "slug": "factory-kit",

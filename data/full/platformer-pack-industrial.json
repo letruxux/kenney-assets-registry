@@ -2,24 +2,23 @@
   "title": "Platformer Pack Industrial",
   "meta": {
     "Released": "September 27, 2017",
-    "Tags": []
+    "Tags": [
+      "industrial",
+      "space",
+      "metal",
+      "platformer",
+      "tile"
+    ],
+    "Category": "2D",
+    "Series": "Platformer Pack",
+    "License": "CC0 License",
+    "Files": 110
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2017-09-27T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "September 27, 2017",

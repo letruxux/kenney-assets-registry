@@ -2,24 +2,21 @@
   "title": "Isometric Miniature Bases",
   "meta": {
     "Released": "June 15, 2023",
-    "Tags": []
+    "Tags": [
+      "isometric",
+      "base",
+      "tabletop"
+    ],
+    "Category": "2D",
+    "Series": "Isometric Miniature",
+    "License": "CC0 License",
+    "Files": 40
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
+    "createdAt": "2023-06-15T00:00:00.000Z",
     "updatedAt": null,
-    "version": ""
+    "version": "1.0"
   },
   "_raw_meta": {
     "Released": "June 15, 2023",

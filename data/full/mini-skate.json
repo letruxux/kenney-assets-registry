@@ -2,34 +2,26 @@
   "title": "Mini Skate",
   "meta": {
     "Released": "August 27, 2023",
-    "Last update 2.0": "October 12, 2026",
-    "Tags": []
+    "Version": "2.0",
+    "Last update": "October 12, 2026",
+    "Tags": [
+      "skateboard",
+      "park"
+    ],
+    "Category": "3D",
+    "Series": "Mini",
+    "License": "CC0 License",
+    "Files": 40
   },
-  "updates": [
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    },
-    {
-      "name": "2.0",
-      "description": "2.0",
-      "date": null
-    },
-    {
-      "name": "",
-      "description": "",
-      "date": null
-    }
-  ],
+  "updates": [],
   "_extracted": {
-    "createdAt": null,
-    "updatedAt": null,
-    "version": ""
+    "createdAt": "2023-08-27T00:00:00.000Z",
+    "updatedAt": "2026-10-12T00:00:00.000Z",
+    "version": "2.0"
   },
   "_raw_meta": {
     "Released": "August 27, 2023",
-    "Last update 2.0": "October 12, 2026",
+    "Last update": "October 12, 2026",
     "Tags": "<a href=\"https://kenney.nl/assets/tag:skateboard\" class=\"asset-tag no-select\">skateboard</a><a href=\"https://kenney.nl/assets/tag:park\" class=\"asset-tag no-select\">park</a>"
   },
   "slug": "mini-skate",
